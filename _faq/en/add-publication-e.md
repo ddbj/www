@@ -13,7 +13,7 @@ date: 2014-01-23T11:22:22
 lang: en
 ---
 Please provide the PubMed ID (recommended) or DOI as the paper information in the form below.    
-<table class="table_faq">
+<table class="table_faq table-orange-header">
   <thead>
     <tr>
       <th>Database</th>
@@ -45,7 +45,7 @@ Please provide the PubMed ID (recommended) or DOI as the paper information in th
       <td>MetaboBank</td> 
       <td>MTBKS1</td>
       <td>MetaboBank Metadata <a href="/metabobank/metadata.html#idf">IDF</a></td> 
-      <td><a href="https://forms.gle/5TAMFHAWmhjZTrny7">Application Form for MeatboBank Update</a></td> 
+      <td><a href="https://forms.gle/5TAMFHAWmhjZTrny7">Application Form for MetaboBank Update</a></td> 
     </tr>
     <tr>
       <td>BioProject</td> 
