@@ -14,7 +14,7 @@ lang: ja
 - [質問送信の前に](/before-sending-inquiries.html) 
 - [DDBJ へのよくある質問 (FAQ)](/faq/ja/index.html)  
 
-{:.contact}
+{: .contact .table-orange-header}
 | 問い合せ先 | フォーム/窓口 |
 |---|
 | DDBJ センター | [DDBJ センター問い合わせフォーム](https://forms.gle/zV4cYCnRCefd4FSz9) |
@@ -23,7 +23,7 @@ lang: ja
 
 ## 登録内容の更新依頼 {#update}
 
-{:.contact}
+{: .contact .table-orange-header}
 | データベース | 更新依頼フォーム |
 |---|
 | DDBJ | [DDBJ 更新依頼フォーム](https://forms.gle/p7ZJhiawJjd3Qnd3A) |
@@ -35,7 +35,7 @@ lang: ja
 
 配列データ登録時に、他アカウントや NCBI/ENA で登録された BioProject/BioSample/SRA を参照する場合
 
-{:.contact}
+{: .contact .table-orange-header}
 | データベース | 依頼フォーム |
 |---|
 | BioProject/BioSample | [BioProject/BioSample 外部参照申請フォーム](https://forms.gle/BibshG6Z7XQ4rH9K9) |
