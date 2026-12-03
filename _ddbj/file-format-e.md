@@ -45,7 +45,7 @@ It is required to validate formats of sequence file by [UME](/ddbj/ume-e.html) o
 
   - First line starts with \[\>\], followed by the Entry name at the head of each sequence.
   - Entry names must be unique in the sequence file.It is common to use clone name or isolate name as unique Entry name.
-  - Entry name is required to be described in less than 32 letters of characters which do not contain space,
+  - Entry name is required to be described in less than 51 letters of characters which do not contain space,
      " double-quote, = equal, | pipe, \> greater-than, \[\] angled brackets or \\ back-slash.
   - The names and the orders of Entry in the both of sequence and [annotation files](#annotation) should be matched.The accession numbers will be assigned in the order of entries.
   - Sequence file is required to contain NO space or blank line.

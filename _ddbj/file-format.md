@@ -48,7 +48,7 @@ atttgaacacacctgctgtggctgtaactctgagatgtgctaaataaaccctctt
   - 特殊なケースを除き，最初(5'端)と最後(3'端)の塩基は n にならないように，末端の n は除去してください。また、特に EST
     などの場合，シークエンサ出力をそのまま送付するのではなく、末端の信頼できない出力を削除するなど精査してください。
   - エントリ名は行頭の「\>」に続けて、 space, " double-quote, = equal, | pipe, \>
-    greater-than, \[\] angled brackets, \\ back-slash を含まない半角英数字 32
+    greater-than, \[\] angled brackets, \\ back-slash を含まない半角英数字 50
     文字以内で記載してください。
   - エントリ名はエントリ毎にユニークな文字列を記載してください。clone 名，isolate
     名といった個々のエントリによって異なる名称の使用が一般的です。
