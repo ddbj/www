@@ -129,7 +129,7 @@ IT IS POSSIBLE THAT SOMEONE IS DOING SOMETHING NASTY!
 Someone could be eavesdropping on you right now (man-in-the-middle attack)!
 It is also possible that a host key has just been changed.
 The fingerprint for the ECDSA key sent by the remote host is
-SHA256:LAPCiua8RAlPIZwE4MKWX7YHMY//rtyjfnUYBj/cnfk.
+SHA256:LAPCiua7RAlPIZwE4MKWX7YHMY//rtyjfnUYBj/cnfk.
 Please contact your system administrator.
 Add correct host key in /Users/test07/.ssh/known_hosts to get rid
 of this message.
