@@ -339,6 +339,16 @@ Analysis に登録されたデータファイルは MD5 チェックサム値の
 参照関係にあるデータとの連動公開については、「FAQ: [BioProject/BioSample/塩基配列データの連動公開の仕組みは？](/faq/ja/bp-bs-seq-release.html)」を参照してください。  
 公開されるとデータが [ftp](https://ddbj.nig.ac.jp/public/ddbj_database/dra/) に公開され、数日以内に [DDBJ Search](https://ddbj.nig.ac.jp/search) でインデックスされ、[NCBI SRA](https://www.ncbi.nlm.nih.gov/sra/) と [EBI SRA](https://ebi.ac.uk/ena) にミラーリングされます。
 
+公開されるデータファイルは以下の三種類です。
+
+- sra: 登録されたデータファイルから作成された SRA 形式のファイル
+- fastq: 登録されたデータファイルから作成された FASTQ 形式のファイル
+- submitted: 登録者がアップロードしたオリジナルのデータファイル
+
+公開データへのアクセス方法は「[FAQ: 公開されている DRA データにアクセスする方法を教えてください](/faq/ja/how-to-download-data.html)」をご覧ください。
+
+アップロードされたデータファイルは、データ公開時に submitted ファイルとしてそのまま公開されます。ファイル名やファイルの中に、個人情報など公開できない情報が含まれていないことを確認してください。
+
 データの処理とステータスについては [DDBJ と SRA におけるデータ処理](/data-processing.html)をご覧ください。
 
 <div class="attention">

@@ -322,6 +322,16 @@ The DRA submission is released according to our [data release policy](/policies-
 Please see "FAQ: [How are linked BioProject/BioSample/sequence data released?](/faq/en/bp-bs-seq-release-e.html)" regarding how linked data are released.  
 After the release, the files are distributed at [ftp](https://ddbj.nig.ac.jp/public/ddbj_database/dra/), the metadata are indexed by [DDBJ Search](https://ddbj.nig.ac.jp/search) and the data are mirrored by [NCBI SRA](https://www.ncbi.nlm.nih.gov/sra/) and [EBI SRA](https://ebi.ac.uk/ena) in a few days.
 
+The following three types of data files are made public.
+
+- sra: SRA-format files generated from the submitted data files
+- fastq: FASTQ-format files generated from the submitted data files
+- submitted: Original data files uploaded by the submitter
+
+For how to access public data, please see "[FAQ: How do I access public DRA data?](/faq/en/how-to-download-data-e.html)".
+
+When the data are released, the uploaded data files are made public as is, as "submitted" files. Please make sure that neither the file names nor the file contents include personal information or any other information that cannot be made public.
+
 <div class="attention">
 All data in a submission are released at the same time. If you want to release data at different time, please divide a submission.
 </div>

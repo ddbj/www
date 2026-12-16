@@ -30,6 +30,9 @@ DRR000001 fastq
 DRR000001 sra
 * https://ddbj.nig.ac.jp/public/ddbj_database/dra/sra/ByExp/sra/DRX/DRX000/DRX000001/DRR000001/DRR000001.sra
 
+DRR1026554 submitted
+* https://ddbj.nig.ac.jp/public/sra/DRR/001/026/554/DRR1026554/submitted/siGM1.fq.gz
+
 ### ftp {#ftp}
 
 wget コマンド等でファイルをダウンロードします。
@@ -45,6 +48,11 @@ wget ftp://ftp.ddbj.nig.ac.jp/ddbj_database/dra/fastq/DRA000/DRA000001/DRX000001
 DRR000001 sra
 ```
 wget ftp://ftp.ddbj.nig.ac.jp/ddbj_database/dra/sra/ByExp/sra/DRX/DRX000/DRX000001/DRR000001/DRR000001.sra
+```
+
+DRR1026554 submitted
+```
+wget ftp://ftp.ddbj.nig.ac.jp/sra/DRR/001/026/554/DRR1026554/submitted/siGM1.fq.gz
 ```
 
 ### ascp {#ascp}
