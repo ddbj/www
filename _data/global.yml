@@ -10,6 +10,8 @@ top_news:
       path: 2026-12-03
     - title: KOBIC が INSDC に Associate Member として加盟しました
       path: 2026-12-16
+    - title: GitHub 上の DDBJ リポジトリの一時非公開について
+      path: 2026-12-16_02
  en:
     - title: Submission support services, Navigation, GGS and Validator
       path: 2026-10-23-e.html
@@ -21,3 +23,5 @@ top_news:
       path: 2026-12-03-e
     - title: KOBIC joins the INSDC as an Associate Member
       path: 2026-12-16-e
+    - title: Temporary Restriction of Public Access to DDBJ Repositories on GitHub
+      path: 2026-12-16_02-e
