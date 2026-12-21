@@ -17,7 +17,7 @@ lang: en
 
 If you want to release your data, specify DDBJ/DRA/GEA/MetaboBank accession numbers to be released.
 
-<table class="table_faq">
+<table class="table_faq table-orange-header">
   <thead>
     <tr>
       <th>Database</th>
@@ -44,7 +44,7 @@ If you want to release your data, specify DDBJ/DRA/GEA/MetaboBank accession numb
     <tr>
       <td>MetaboBank</td> 
       <td>MTBKS1</td> 
-      <td><a href="https://forms.gle/5TAMFHAWmhjZTrny7">MeatboBank Update request form</a></td> 
+      <td><a href="https://forms.gle/5TAMFHAWmhjZTrny7">MetaboBank Update request form</a></td> 
     </tr>
     <tr>
       <td>BioProject</td> 

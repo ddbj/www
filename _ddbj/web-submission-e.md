@@ -104,9 +104,18 @@ the following cases are included, but not limited to them.
   - Regarding the update request after you have got accession number(s), contact us via the [Data Update form](https://forms.gle/txmEtADnPpY2rnjKA).
   - If you encounter any problem during submission, please contact us with "Submission ID" through [contact form](https://forms.gle/ZXteuEPM4SSm5HUt8).
 
+## Start a submission {#start}
+
+<div class="attention start-box" markdown="1">
+
+To start a new submission, go to NSSS and click the **\[Create new submission\]** button.
+
 <div class="start-button" markdown="1">
 
-**[Start new submission](https://ddbj.nig.ac.jp/submission)**    
-Click **\[Create new submission\]** on the next page.
+**[Go to the Nucleotide Sequence Submission System (NSSS)](https://ddbj.nig.ac.jp/submission)**
 
 </div>
+
+</div>
+
+You can also proceed to NSSS from the [Nucleotide Submission Portal]({{ site.nuc_portal_url }}?kind=other_small).

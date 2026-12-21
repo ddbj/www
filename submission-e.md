@@ -21,6 +21,7 @@ The table of databases and data submission systems of the Bioinformation and DDB
       <td><a href="/ddbj/index-e.html">Annotated/Assembled Sequences (DDBJ)</a></td> 
       <td>For flatfile, a counterpart of GenBank (INSDC).</td>
       <td>
+      &bull; <a href="{{ site.nuc_portal_url }}">Nucleotide Submission Portal</a>: The entry point to NSSS and MSS (start new submissions here).<br>
       &bull; <a href="/ddbj/web-submission-e.html">NSSS</a>: Nucleotide Sequence Submission System via web form.<br>
       &bull; <a href="/ddbj/mss-e.html">MSS</a>: Data submission system for large scale sequences, not suitable for NSSS.<br>
       &bull; <a href="https://dfast.ddbj.nig.ac.jp/">DFAST</a>: An automatic annotation service for prokaryotic genomes.<br>
@@ -60,6 +61,8 @@ The table of databases and data submission systems of the Bioinformation and DDB
 </table>
 
 Depending on your research purposes and data categories, you need to submit your data to some of the above databases.
+
+{% include nuc-portal-entry.html lang="en" %}
 
 ## Small-scale Nucleotide Sequence Data Submissions {#small}
 

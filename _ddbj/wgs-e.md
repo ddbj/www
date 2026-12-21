@@ -59,7 +59,7 @@ You can submit WGS data to DDBJ via [Mass Submission System (MSS)](/ddbj/mss-e.h
    - Plasmids contigs alone.
 
 ## Submission of WGS entry
-The Submitters visit the <a href="https://mss.ddbj.nig.ac.jp/home">MSS form</a> site and make an application.
+The Submitters visit the <a href="{{ site.nuc_portal_url }}">Nucleotide Submission Portal</a> and make an application.
   - Prior to assembly sequence data submission, it is required to submit to BioProject and BioSample databases.
   - If you wish to annotate all protein-coding genes and non-protein-coding RNA genes on the assembly sequences, please register a locus_tag prefix when submitting each BioSample.
   - Sample annotation: <a href="https://docs.google.com/spreadsheets/d/15gLGL5FMV8gRt46ezc2Gmb-R1NbYsIGMssB0MyHkcwE/edit?pli=1&gid=1134992157#gid=1134992157">(WGS sample annotation)</a>.

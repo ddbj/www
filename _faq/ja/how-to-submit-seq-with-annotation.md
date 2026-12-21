@@ -10,7 +10,7 @@ date: 2014-06-02T15:27:35
 lang: ja
 ---
 
-以下の登録方法があります。
+新規登録は、[塩基配列 Submission Portal](/ddbj/submission.html#accept) から開始してください。以下の登録方法があります。
 - [DDBJ 塩基配列登録システム](/ddbj/web-submission.html) (NSSS): web 経由のフォーム入力によるデータ送信
 - [Mass Submission System](/ddbj/mss.html) (MSS): 登録ファイルを送信
 

@@ -13,7 +13,7 @@ lang: en
 - [Before sending inquiry to us](before-sending-inquiries-e.html)
 - [FAQ](https://www.ddbj.nig.ac.jp/faq/en/index-e.html)
 
-{:.contact}
+{: .contact .table-orange-header}
 | Contact to | Form/Contact |
 |---|
 | DDBJ Center | [DDBJ Center Contact Form](https://forms.gle/wAHpqT84ji6hTb966) |
@@ -21,7 +21,7 @@ lang: en
 
 ## Data Update Requests {#update}
 
-{:.contact}
+{: .contact .table-orange-header}
 | Database | Form |
 |---|
 | DDBJ | [Application Form for DDBJ Update](https://forms.gle/i9bNhfJoTmRgJ9yQ8) |
@@ -33,7 +33,7 @@ lang: en
 
 In case you need to refer to BioProject/BioSample/SRA registered by another account when registering sequence data
 
-{:.contact}
+{: .contact .table-orange-header}
 | Database | Form |
 |---|
 | BioProject/BioSample/SRA | [Application Form for BioProject/BioSample Cross-reference](https://forms.gle/U7DUk8cGZqao6nwC8) |

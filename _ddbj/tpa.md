@@ -54,7 +54,7 @@ TPA は以下の４種類に分けて登録を受け付けます。
   - 生物学的実験に基づいた gene name もしくは product name が加えられていない、完全長ゲノム配列に代表されるような配列の場合。
 
 ## TPA 登録における注意事項    
-  - 登録は、<a href="https://www.ddbj.nig.ac.jp/ddbj/mss.html">Mass Submission System (MSS) </a>を御利用下さい。登録の申し込みは <a href="https://mss.ddbj.nig.ac.jp">MSS form </a>から行います。
+  - 登録は、<a href="https://www.ddbj.nig.ac.jp/ddbj/mss.html">Mass Submission System (MSS) </a>を御利用下さい。登録の申し込みは <a href="{{ site.nuc_portal_url }}">塩基配列 Submission Portal</a> から行います。
   - TPA データの登録には、引用する配列のアクセッション番号の記載が必須です。
   - TPA データの登録には、引用するプライマリーエントリの配列が既に INSDC の 'プライマリー(つまり TPA ではない)データ' として登録済である必要があります。
   - 登録予定の配列の中に、ご自身で配列決定を行った領域を含む場合には、先にその部分をプライマリーエントリとして登録してアクセッション番号を受領後、当該エントリを引用して TPA データ全長の登録を行なって下さい。

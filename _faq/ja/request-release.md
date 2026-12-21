@@ -18,7 +18,7 @@ lang: ja
 データ公開を希望する場合、DDBJ/DRA/GEA/MetaboBank データに対するアクセッション番号または Submission ID で公開対象を指定します。
 
 
-<table class="table_faq">
+<table class="table_faq table-orange-header">
   <thead>
     <tr>
       <th>データベース</th>

@@ -66,7 +66,7 @@ WGSデータの登録は [Mass Submission System (MSS)](/ddbj/mss.html) で受�
 
 ## WGS entry の登録
 <dl>
-  <dd><a href="https://mss.ddbj.nig.ac.jp">MSS form </a>から申し込みを行います。</dd>
+  <dd><a href="{{ site.nuc_portal_url }}">塩基配列 Submission Portal</a> から申し込みを行います。</dd>
   <dd>
     <ul>
       <li>登録に先立ち、<a href="/bioproject/index.html">BioProject Database</a> と <a href="/biosample/index.html">BioSample Database</a>の登録が必要です。</li>

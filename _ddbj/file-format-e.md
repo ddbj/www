@@ -41,11 +41,11 @@ atttgaacacacctgctgtggctgtaactctgagatgtgctaaataaaccctctt
 
 ### Format and Syntax  {#agp_format}
 
-It is required to validate formats of sequence file by [UME](/ddbj/ume-e.html) or [Parser](/ddbj/parser-e.html).
+The submission files are validated automatically when you upload them to the Nucleotide Submission Portal. If you would like to check the format on your computer before uploading, you can use [UME](/ddbj/ume-e.html) or [Parser](/ddbj/parser-e.html).
 
   - First line starts with \[\>\], followed by the Entry name at the head of each sequence.
   - Entry names must be unique in the sequence file.It is common to use clone name or isolate name as unique Entry name.
-  - Entry name is required to be described in less than 32 letters of characters which do not contain space,
+  - Entry name is required to be described in less than 51 letters of characters which do not contain space,
      " double-quote, = equal, | pipe, \> greater-than, \[\] angled brackets or \\ back-slash.
   - The names and the orders of Entry in the both of sequence and [annotation files](#annotation) should be matched.The accession numbers will be assigned in the order of entries.
   - Sequence file is required to contain NO space or blank line.
@@ -96,8 +96,7 @@ Example:Annotation file (<span class="red">Required</span>)
 
 ## Format and Syntax  {#annotation_format}
 
-It is required to validate formats of annotation file by
-[UME](/ddbj/ume-e.html) or [Parser](/ddbj/parser-e.html).
+The submission files are validated automatically when you upload them to the Nucleotide Submission Portal. If you would like to check the format on your computer before uploading, you can use [UME](/ddbj/ume-e.html) or [Parser](/ddbj/parser-e.html).
 
 Entry  
 : Please enter the Entry name into Entry column. Entry name has to correspond to each name in the sequence file as described at [How to Make Sequence File](#sequence).
@@ -422,7 +421,7 @@ Example: source and CDS features in annotation file (<span class="red">Requierd<
     Features have mandatory Qualifier(s). Please be sure to specify Features and Qualifiers according to their name in the table. They are strictly defined such as case-sensitive (to distinguish upper case or lower), to use "\_" \[underscore\], and so on.
   - See also [Sample annotation file](#sample) and [Description Examples of Sequence Data](/ddbj/example-e.html)
   - When you describe CDS features, [Protein Coding Sequence; CDS feature](/ddbj/cds-e.html) would be helpful.
-  - Files containing CDS feature(s) should be checked with [UME](/ddbj/ume-e.html) or [transChecker](/ddbj/transchecker-e.html).
+  - The amino acid translation of CDS features is also validated when you upload the files. To check it on your computer, you can use [UME](/ddbj/ume-e.html) or [transChecker](/ddbj/transchecker-e.html).
 
 ### Requirements for Describing Value  {#describing_value}
 

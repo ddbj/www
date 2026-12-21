@@ -1,6 +1,6 @@
 ---
 layout: simple
-title: ファイルのサイズが大きすぎたり、ファイル数が多すぎるため、MSS フォームからファイルを送ることができない場合はどのようにしたらよいでしょうか？
+title: ファイルのサイズが大きすぎたり、ファイル数が多すぎるため、塩基配列 Submission Portal にブラウザからファイルをアップロードできない場合はどのようにしたらよいでしょうか？
 category: faq
 db:
   - ddbj
@@ -10,4 +10,4 @@ date: 2022-06-17T00:00:00
 lang: ja
 ---
 
-MSS form から登録ファイルを送信できない場合は、[SFTP によるファイル転送](/upload.html)を利用してください。
+ブラウザからのアップロードは合計 1 GB までです。1 GB を超える場合は、[SFTP によるファイル転送](/upload.html)を利用し、[塩基配列 Submission Portal](/ddbj/submission.html#accept) の「SFTP から取り込む」で取り込んでください（[SFTP サーバーに設置する登録ファイルの形式](/ddbj/mss.html#sftpmss)）。

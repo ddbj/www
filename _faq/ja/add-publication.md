@@ -18,7 +18,7 @@ lang: ja
 担当者が登録データに論文情報を記載します。    
 所定のフォームから論文の Pubmed ID (推奨) もしくは DOI をお知らせください。
 
-<table class="table_faq">
+<table class="table_faq table-orange-header">
   <thead>
     <tr>
       <th>データベース</th>

@@ -106,10 +106,18 @@ BioProject/BioSample との連携のために [DBLINK](/ddbj/flat-file.html#DBLI
   - アクセッション番号を取得済のデータの修正については [DDBJ 更新依頼フォーム](https://forms.gle/mcQaJshvAKRdggz16)よりご連絡ください。
   - 入力途中でのトラブルは、"Submission ID" とともに、[お問い合わせフォーム](https://forms.gle/zV4cYCnRCefd4FSz9)よりご連絡ください。
 
+## 登録を開始する {#start}
+
+<div class="attention start-box" markdown="1">
+
+新規登録をするには、NSSS に移動し **\[Create new submission\]** ボタンを押してください。
 
 <div class="start-button" markdown="1">
 
-**[新規登録の開始](https://ddbj.nig.ac.jp/submission )**  
-次ページで **[Create new submission\]** をクリックしてください。
+**[Web 版塩基配列登録システム (NSSS) に移動](https://ddbj.nig.ac.jp/submission)**
 
 </div>
+
+</div>
+
+NSSS は[塩基配列 Submission Portal]({{ site.nuc_portal_url }}?kind=other_small)から進むこともできます。

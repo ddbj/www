@@ -10,7 +10,7 @@ date: 2014-06-16T16:05:27
 lang: en
 ---
 
-Select from following two ways.    
+Start a new submission at the [Nucleotide Submission Portal](/ddbj/submission-e.html#accept). Select from following two ways.    
 - [DDBJ Nucleotide Sequence Submission System](/ddbj/web-submission-e.html ) (NSSS): an interactive application to enter all of items via web form
 - [Mass Submission System](/ddbj/mss-e.html ) (MSS): to send submission files to DDBJ, directly
 

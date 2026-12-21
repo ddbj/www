@@ -41,14 +41,14 @@ atttgaacacacctgctgtggctgtaactctgagatgtgctaaataaaccctctt
 
 ### 書式と構文  {#agp_format} 
 
-必ず、[UME](/ddbj/ume.html) または [Parser](/ddbj/parser.html) を用いて、配列ファイルとアノテーションファイルの書式をご確認ください。
+登録ファイルは、塩基配列 Submission Portal にアップロードしたときに自動で検証されます。アップロードの前に手元で書式を確かめたい場合は、[UME](/ddbj/ume.html) または [Parser](/ddbj/parser.html) を利用できます。
 
   - ベクター，リンカー，アダプターなどの配列（technical
     readと呼びます）は必ず除去してください。ただし、ベクターなどの配列自体を報告する場合は、除去する必要はありません。
   - 特殊なケースを除き，最初(5'端)と最後(3'端)の塩基は n にならないように，末端の n は除去してください。また、特に EST
     などの場合，シークエンサ出力をそのまま送付するのではなく、末端の信頼できない出力を削除するなど精査してください。
   - エントリ名は行頭の「\>」に続けて、 space, " double-quote, = equal, | pipe, \>
-    greater-than, \[\] angled brackets, \\ back-slash を含まない半角英数字 32
+    greater-than, \[\] angled brackets, \\ back-slash を含まない半角英数字 50
     文字以内で記載してください。
   - エントリ名はエントリ毎にユニークな文字列を記載してください。clone 名，isolate
     名といった個々のエントリによって異なる名称の使用が一般的です。
@@ -101,8 +101,7 @@ atttgaacacacctgctgtggctgtaactctgagatgtgctaaataaaccctctt
 
 ## 書式と構文
 
-必ず、[UME](/ddbj/ume.html) または [Parser](/ddbj/parser.html)
-を用いて、配列ファイルとアノテーションファイルの書式をご確認ください。
+登録ファイルは、塩基配列 Submission Portal にアップロードしたときに自動で検証されます。アップロードの前に手元で書式を確かめたい場合は、[UME](/ddbj/ume.html) または [Parser](/ddbj/parser.html) を利用できます。
 
 Entry  
 : [登録ファイル形式：配列ファイル](#sequence)で示した配列ファイルと対応するエントリ名を入力してください。
@@ -419,8 +418,8 @@ Table Definition](/ddbj/feature-table.html)をご参照ください。
     ご参照ください。
   - CDS の記載に際しましては、[タンパク質コード配列; CDS feature について](/ddbj/cds.html)を
     ご参照ください。
-  - CDS feature を含むデータは、必ず、[UME](/ddbj/ume.html) または
-    [transChecker](/ddbj/transchecker.html) を用いてアミノ酸翻訳をご確認ください。
+  - CDS feature のアミノ酸翻訳も、アップロードしたときに自動で検証されます。手元で確かめたい場合は、
+    [UME](/ddbj/ume.html) または [transChecker](/ddbj/transchecker.html) を利用できます。
 
 ### Value の書式  {#describing_value}
 

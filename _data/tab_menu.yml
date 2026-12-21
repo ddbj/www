@@ -154,6 +154,8 @@ ddbj:
       children:
         - title: 塩基配列の登録
           url: /ddbj/submission.html
+        - title: 塩基配列 Submission Portal
+          url: /ddbj/submission-portal.html
         - title: Web 版塩基配列登録システム
           url: /ddbj/web-submission.html
         - title: Mass Submission System
@@ -249,6 +251,8 @@ ddbj:
       children:
         - title: Before Submission
           url: /ddbj/submission-e.html
+        - title: Nucleotide Submission Portal
+          url: /ddbj/submission-portal-e.html
         - title: Web submission
           url: /ddbj/web-submission-e.html
         - title: Mass Submission

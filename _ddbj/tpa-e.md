@@ -58,7 +58,7 @@ Refer also [Unacceptable records for TP](/ddbj/tpa-table-e.html#nottpa)
     
 
 ## Notes on the TPA submission
-  - TPA data can be submitted through <a href="https://www.ddbj.nig.ac.jp/ddbj/mss-e.html"> Mass Submission System (MSS) </a>. Please visit the <a href="https://mss.ddbj.nig.ac.jp">MSS form </a> site to complete the TPA submission.
+  - TPA data can be submitted through <a href="https://www.ddbj.nig.ac.jp/ddbj/mss-e.html"> Mass Submission System (MSS) </a>. Please visit the <a href="{{ site.nuc_portal_url }}">Nucleotide Submission Portal</a> to complete the TPA submission.
   - The accession numbers of primary entries used to assemble a TPA sequence must be cited for TPA submission.
   - The sequences of [primary entries](#definition_of_primary) used
     to assemble a TPA sequence are required to be submitted to INSDC

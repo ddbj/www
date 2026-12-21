@@ -1,7 +1,31 @@
 top_news:
  ja:
-    - title: 利用規約の改訂について（アクセスと利益配分）
-      path: 2026-06-30_2
- en:  
-    - title: Revision of the Terms of Use (Access and Benefit-Sharing)
-      path: 2026-06-30_2-e
+    - title: 登録を支援するナビゲーション、GGS と validator のご案内
+      path: 2026-10-23.html
+    - title: ミラーリングしているNCBI・EBI由来SRAデータの提供形式をSRA Normalized（Full）からSRA Liteへ変更します
+      path: 2026-11-16.html
+    - title: ヒトデータの登録に必要なDBCLSへのデータ提供申請の手続きに2か月以上かかっています
+      path: 2026-11-27
+    - title: 生命情報・DDBJ センター年末年始休業のお知らせ
+      path: 2026-12-03
+    - title: KOBIC が INSDC に Associate Member として加盟しました
+      path: 2026-12-16
+    - title: GitHub 上の DDBJ リポジトリの一時非公開について
+      path: 2026-12-16_02
+    - title: (12/24 9:00-17:00) DDBJ センターの登録、検索・解析サービス停止のお知らせ
+      path: 2026-12-18      
+ en:
+    - title: Submission support services, Navigation, GGS and Validator
+      path: 2026-10-23-e.html
+    - title: Change in the distribution format of mirrored NCBI- and EBI-derived SRA data from SRA Normalized (Full) to SRA Lite
+      path: 2026-11-16-e.html
+    - title: DBCLS data submission applications required for human data submission are taking more than two months
+      path: 2026-11-27-e
+    - title: Suspension of DDBJ Center activity during the New Year Holidays
+      path: 2026-12-03-e
+    - title: KOBIC joins the INSDC as an Associate Member
+      path: 2026-12-16-e
+    - title: Temporary Restriction of Public Access to DDBJ Repositories on GitHub
+      path: 2026-12-16_02-e
+    - title: (24th December 9:00 - 17:00(JST)) Suspension of DDBJ services due to NIG supercomputer maintenance
+      path: 2026-12-18-e

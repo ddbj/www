@@ -14,6 +14,8 @@ lang: en
 To use [Mass Submission System (MSS)](/ddbj/mss-e.html), submitters have to make submission files by themselves.    
 However, since NSSS can not accept all types of sequence data, it may be required to use MSS for your data submission.  
 
+New submissions for both systems start at the [Nucleotide Submission Portal](/ddbj/submission-e.html#accept). When you select the type of your sequences there, you are guided to the submission system to use.    
+
 Use [Submission navigation](/submission-navigation-e.html ).     
 See [Workflow of the data submission to DDBJ](/ddbj/submission-e.html#workflow )    
 Based on above information, select either of them as needed.    
