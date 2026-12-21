@@ -26,7 +26,7 @@ UME (Utilities for MSS file Error check) は Mass Submission System (MSS) を利
 
 |  名称  |  機能  |
 |---|
-|  [Parser](#validation-2)  |  [配列ファイル](/ddbj/file-format.html#sequence) と[アノテーションファイル](/ddbj/file-format.html#annotation)<br>の構文とフォーマットを検証します。<br>登録ファイルを DDBJ 送付する際には、必ず Parser を用いてファイルの確認を行い、エラーのない状態にしてから送付してください。   |
+|  [Parser](#validation-2)  |  [配列ファイル](/ddbj/file-format.html#sequence) と[アノテーションファイル](/ddbj/file-format.html#annotation)<br>の構文とフォーマットを検証します。   |
 |  [transChecker](#validation-3)  |  [CDS (タンパク質をコードする配列)](/ddbj/cds.html)feature でアミノ酸翻訳の可否とその配列を検証します。  |
 |  [FFconv](#validation-4)  |  [配列ファイル](/ddbj/file-format.html#sequence) と [アノテーションファイル](/ddbj/file-format.html#annotation) から、擬似的な [フラットファイル](/ddbj/flat-file.html) を作成します。 |
 |  [AGPParser](#agpparser)  |  contig([CON エントリ](/ddbj/con.html)) を登録する場合、[AGPファイル](/ddbj/file-format.html#agp) と [アノテーションファイル](/ddbj/file-format.html#annotation) の構文とフォーマットを検証します。  |

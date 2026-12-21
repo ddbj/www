@@ -232,14 +232,14 @@ Submitters can transfer the submission files from the Nucleotide Submission Port
 
 ### File format for uploading to SFTP server  {#sftpmss}
 
-<!-- TODO(nuc): the location on the SFTP server. Fix the first line after confirming that the mass directory can be chosen in the production Nucleotide Submission Portal -->
+{% comment %}TODO: the location on the SFTP server. Fix the first line after confirming that the mass directory can be chosen in the production Nucleotide Submission Portal{% endcomment %}
 - Place the submission files in the mass directory on the SFTP server, or in a subdirectory under it. Choose the directory to import with "Import from SFTP" of the Nucleotide Submission Portal.
 - Only the files directly under the chosen directory are imported. Files in its subdirectories are not imported, so place the submission files together in one directory.
 - There are some rules for the submission file name.
     - File extension of the annotation file should be <span style="background-color: #e8e8e8;">.ann</span>
     - File extension of the nucleotide sequence file should be either one of <span style="background-color: #e8e8e8;">.fasta</span>, <span style="background-color: #e8e8e8;">.fa</span>, <span style="background-color: #e8e8e8;">.fna</span>, <span style="background-color: #e8e8e8;">.fsa</span>, or <span style="background-color: #e8e8e8;">.seq</span>
     - An annotation file and a nucleotide sequence file must comprise a pair. The system determines as a pair whose filenames without the extension has the same name.
-    - Use alphanumeric and part of symbolic (excluding space, backtick, angle brackets "<>", parentheses "()", and other such symbols) characters for the file name. Do not include multibyte character such as Japanese font.
+    - Use only alphanumeric characters, hyphens (-), underscores (_) and periods (.) in file names. Spaces and the following symbols cannot be used: <code>/ \ : * ? " &lt; &gt; | $ &#96; ; &amp; ' ( ) [ ] { } ! # % ^ ~</code>. Do not use multibyte characters such as Japanese.
 - Files compressed with gzip (<span style="background-color: #e8e8e8;">.gz</span>) or bzip2 (<span style="background-color: #e8e8e8;">.bz2</span>) can be imported as they are. Archives that bundle multiple files, such as tar or zip, are not supported, so compress each file separately (e.g. genome1.ann and genome1.fasta.gz).
 - The size that can be imported is up to 1 GB in total for the annotation files and up to 20 GB in total for the nucleotide sequence files (both in uncompressed size).
 

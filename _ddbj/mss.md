@@ -149,7 +149,7 @@ table tr:hover {
 OS: Windows, Linux/macOS
 説明：[UME ユーザーマニュアル](/ddbj/ume.html)
 - Parser
-[配列ファイル]/ddbj/file-format.html#sequence)と[アノテーションファイル](/ddbj/file-format.html#annotation)のフォーマットチェックを行います。
+[配列ファイル](/ddbj/file-format.html#sequence)と[アノテーションファイル](/ddbj/file-format.html#annotation)のフォーマットチェックを行います。
 OS: Linux
 説明：[Parser ユーザーマニュアル](/ddbj/parser.html)
 - transChecker
@@ -222,14 +222,14 @@ c. 単一真核生物個体の chromosome ドラフトゲノムとアセンブ�
 
 ### SFTP サーバーに設置する登録ファイルの形式 {#sftpmss}
 
-<!-- TODO(nuc): SFTP の置き場所。本番の塩基配列 Submission Portal で従来の mass ディレクトリを選択できるかを確かめてから、下の 1 行目を確定する -->
+{% comment %}TODO: SFTP の置き場所。本番の塩基配列 Submission Portal で従来の mass ディレクトリを選択できるかを確かめてから、下の 1 行目を確定する{% endcomment %}
 - 登録ファイルは、SFTP サーバーの mass ディレクトリ、またはその配下のサブディレクトリに設置してください。塩基配列 Submission Portal の「SFTP から取り込む」で、取り込むディレクトリを選択します。
 - 選択したディレクトリの直下にあるファイルのみを取り込みます。サブディレクトリの中のファイルは取り込みませんので、登録ファイルは 1 つのディレクトリにまとめて設置してください。
 - 登録ファイル名には次の制約があります。
     - アノテーションファイルの拡張子が <span style="background-color: #e8e8e8;">.ann</span> であること。
     - 塩基配列ファイルの拡張子が <span style="background-color: #e8e8e8;">.fasta</span>、<span style="background-color: #e8e8e8;">.fa</span>、<span style="background-color: #e8e8e8;">.fna</span>、<span style="background-color: #e8e8e8;">.fsa</span>、<span style="background-color: #e8e8e8;">.seq</span> のいずれかであること。
     - アノテーションファイルと塩基配列ファイルがペアになっていること。拡張子を除いたファイル名称が同一なファイルがペアになります。
-    - ファイル名は、スペース、バッククォート、アングルブラッケッツ"<>"、丸括弧"()"などの記号を含まない半角英数記号とし、日本語のようなマルチバイト文字を使用しないこと
+    - ファイル名には、半角英数字、ハイフン（-）、アンダースコア（_）、ピリオド（.）を使用してください。スペースと次の記号は使用できません: <code>/ \ : * ? " &lt; &gt; | $ &#96; ; &amp; ' ( ) [ ] { } ! # % ^ ~</code>。日本語のようなマルチバイト文字は使用しないでください
 - gzip（<span style="background-color: #e8e8e8;">.gz</span>）または bzip2（<span style="background-color: #e8e8e8;">.bz2</span>）で圧縮したファイルは、そのまま取り込めます。tar や zip などで複数のファイルをまとめたアーカイブには対応していませんので、ファイルごとに圧縮してください（例: genome1.ann と genome1.fasta.gz）。
 - 取り込めるファイルサイズは、アノテーションファイルが合計 1 GB まで、塩基配列ファイルが合計 20 GB まで（いずれも展開後のサイズ）です。
 
