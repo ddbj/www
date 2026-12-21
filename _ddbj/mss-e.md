@@ -232,8 +232,7 @@ Submitters can transfer the submission files from the Nucleotide Submission Port
 
 ### File format for uploading to SFTP server  {#sftpmss}
 
-{% comment %}TODO: the location on the SFTP server. Fix the first line after confirming that the mass directory can be chosen in the production Nucleotide Submission Portal{% endcomment %}
-- Place the submission files in the mass directory on the SFTP server, or in a subdirectory under it. Choose the directory to import with "Import from SFTP" of the Nucleotide Submission Portal.
+- Place the submission files in the mass directory (~/mass) on the SFTP server, or in a subdirectory under it. Choose the directory to import with "Import from SFTP" of the Nucleotide Submission Portal.
 - Only the files directly under the chosen directory are imported. Files in its subdirectories are not imported, so place the submission files together in one directory.
 - There are some rules for the submission file name.
     - File extension of the annotation file should be <span style="background-color: #e8e8e8;">.ann</span>
