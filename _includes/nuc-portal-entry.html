@@ -10,7 +10,7 @@
 {%- endcomment -%}
 {%- assign nuc_lang = include.lang | default: "ja" -%}
 {%- assign nuc_url = site.nuc_portal_url | append: include.query -%}
-<div class="attention" markdown="1">
+<div class="attention portal-entry" markdown="1">
 
 {% if nuc_lang == "en" -%}
 **{{ include.heading | default: "The entry points to NSSS and MSS have been unified into the Nucleotide Submission Portal" }}**
