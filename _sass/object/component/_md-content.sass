@@ -379,6 +379,20 @@ $MARGIN_BOTTOM: 1rem
     .start-button
       background-color: $COLOR_PORTAL_PALE
 
+  // 登録の開始の案内（薄い緑の枠に、濃い緑のボタンを中央に置く。NSSS のページの「登録を開始する」）
+  .attention.start-box
+    background-color: $COLOR_PORTAL_VERY_PALE
+    border-left-color: $COLOR_PORTAL_KEY
+    .start-button
+      display: table
+      margin: 1.5rem auto .5rem
+      padding: .8rem 2.4rem
+      border-radius: .4rem
+      background-color: $COLOR_PORTAL_DARK
+      a
+        color: #fff
+        text-decoration: none
+
   .nsss-menu
     display: flex
     .nsss-icon

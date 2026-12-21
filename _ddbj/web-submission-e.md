@@ -106,6 +106,8 @@ the following cases are included, but not limited to them.
 
 ## Start a submission {#start}
 
+<div class="attention start-box" markdown="1">
+
 To start a new submission, go to NSSS and click the **\[Create new submission\]** button.
 
 <div class="start-button" markdown="1">
@@ -114,4 +116,4 @@ To start a new submission, go to NSSS and click the **\[Create new submission\]*
 
 </div>
 
-{% include nuc-portal-entry.html lang="en" heading="Start a new submission at the Nucleotide Submission Portal" short=true query="?kind=other_small" %}
+</div>

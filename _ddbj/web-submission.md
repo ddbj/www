@@ -108,6 +108,8 @@ BioProject/BioSample との連携のために [DBLINK](/ddbj/flat-file.html#DBLI
 
 ## 登録を開始する {#start}
 
+<div class="attention start-box" markdown="1">
+
 新規登録をするには、NSSS に移動し **\[Create new submission\]** ボタンを押してください。
 
 <div class="start-button" markdown="1">
@@ -116,4 +118,4 @@ BioProject/BioSample との連携のために [DBLINK](/ddbj/flat-file.html#DBLI
 
 </div>
 
-{% include nuc-portal-entry.html lang="ja" heading="新規登録は、塩基配列 Submission Portal から開始してください" short=true query="?kind=other_small" %}
+</div>
