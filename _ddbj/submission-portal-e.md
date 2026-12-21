@@ -1,0 +1,83 @@
+---
+layout: tabbed_indexed_content
+title: Nucleotide Submission Portal
+service_name: DDBJ Annotated/Assembled Sequences
+category: ddbj
+current_tab: submission
+lang: en
+related_pages:
+  - title: Nucleotide Sequence Submission
+    url: /ddbj/submission-e.html
+  - title: MSS - Mass Submission System
+    url: /ddbj/mss-e.html
+  - title: Nucleotide Sequence Submission System (NSSS)
+    url: /ddbj/web-submission-e.html
+  - title: Submission File Format
+    url: /ddbj/file-format-e.html
+  - title: DDBJ account
+    url: /ddbj-account-e.html
+---
+
+## Overview  {#outline}
+
+The Nucleotide Submission Portal is a service for submitting nucleotide sequence data to DDBJ. New submissions start here.
+
+- You can submit by uploading the submission files you have prepared (an annotation file (.ann) and a sequence file). It replaces the application form of the [Mass Submission System (MSS)](/ddbj/mss-e.html) (the previous MSS form).
+- For some submission categories, you can complete the submission without preparing submission files, just by uploading sequence files (FASTA) and entering the required information on the screens (the former GGS is now part of the Portal).
+- You can import and submit the results of [DFAST](https://dfast.ddbj.nig.ac.jp/), the automatic annotation pipeline for prokaryotes.
+- You can also proceed from here to the [Nucleotide Sequence Submission System (NSSS)](/ddbj/web-submission-e.html), which is for a small number of sequences.
+
+{% include nuc-portal-entry.html lang="en" heading="Open the Nucleotide Submission Portal" short=true %}
+
+## Choose how to submit  {#choose}
+
+On the home page of the Nucleotide Submission Portal, choose how to submit according to the data you have.
+
+| Data you have | What to choose on the home page | What happens |
+|---|---|---|
+| Sequence files (FASTA) only | "Start a new nucleotide submission", then the kind of sequences | A tool for that kind is shown. Upload your FASTA file and enter the required information, and the submission files are created |
+| Submission files (.ann and a sequence file) | "Upload submission files / Mass Submission System (MSS)" | Upload them from the browser, or transfer them to the SFTP server and import them with "Import from SFTP" |
+| DFAST results | "Import DFAST job results" | Specify the DFAST job IDs to import |
+
+The kinds of sequences you can choose under "Start a new nucleotide submission" are:
+
+- Prokaryotic (bacterial / archaeal) genome
+- Eukaryotic genome
+- Complete viral genome
+- Transcriptome assembly (TSA)
+- Marker gene (e.g. 16S rRNA)
+- Other genes (a few sequences): you proceed to the Nucleotide Sequence Submission System (NSSS)
+
+Uploading from the browser is limited to 1 GB in total. Importing from SFTP accepts up to 20 GB of sequence files in total. See [How to upload the submission files](/ddbj/mss-e.html#sendfiles) of MSS for details.
+
+## What to prepare before you start  {#prepare}
+
+- **DDBJ account**: needed to log in. If you do not have one, please create it ([DDBJ account](/ddbj-account-e.html)).
+- **BioProject ID and BioSample ID**: for genomes and some other kinds of data, register a BioProject and a BioSample in [D-way](https://ddbj.nig.ac.jp/D-way) and obtain their IDs beforehand. If you describe annotation, also reserve a locus_tag prefix when you register the BioSample. Whether they are required depends on the kind of data ([Requirement of BioProject, BioSample ID](/ddbj/mss-e.html#mssprjtable)).
+- **Sequence files (FASTA format)**, or submission files ([Submission File Format](/ddbj/file-format-e.html)).
+
+## Submission flow  {#flow}
+
+1. Create or upload the submission files at the Nucleotide Submission Portal.
+2. Follow the steps on the screen: check the validation results, confirm the contact person and the hold date, enter the application details, and Submit.
+3. An NSUB-ID (the submission receipt number) is issued, and you receive an acknowledgement email.
+4. Annotators check the submitted files. If you are asked to correct them, submit the corrected files from the Submission page of the Nucleotide Submission Portal.
+5. If there are no problems, accession numbers are issued and sent to the contact person.
+6. The data are released on the hold date you specified.
+
+For details of the review and the release, see [Review of the submission files](/ddbj/mss-e.html#review) and [Publication of the data](/ddbj/mss-e.html#publication) of MSS.
+
+## What goes into one application (Submission)  {#submission}
+
+Files whose contact person, data type and hold date are all the same can be applied for together as one Submission. Files that differ in any of them are split into separate Submissions (the same rule as [MSS](/ddbj/mss-e.html#submission)). Files not Submitted within 30 days are deleted.
+
+## Guides  {#guide}
+
+For how to use the screens and guides for each kind of data, see [Getting started]({{ site.nuc_portal_url }}guide/start) of the Nucleotide Submission Portal.
+
+## Contact  {#contact}
+
+- Questions about the submitted data (review, release, accession numbers, etc.): mass@ddbj.nig.ac.jp
+- Questions about using the Nucleotide Submission Portal, and error reports: dfast@nig.ac.jp
+
+Please include your NSUB-ID (before Submit, the temporary number shown on the screen).
