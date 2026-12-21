@@ -119,3 +119,5 @@ BioProject/BioSample との連携のために [DBLINK](/ddbj/flat-file.html#DBLI
 </div>
 
 </div>
+
+NSSS は[塩基配列 Submission Portal]({{ site.nuc_portal_url }}?kind=other_small)から進むこともできます。

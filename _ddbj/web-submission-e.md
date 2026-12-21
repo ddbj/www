@@ -117,3 +117,5 @@ To start a new submission, go to NSSS and click the **\[Create new submission\]*
 </div>
 
 </div>
+
+You can also proceed to NSSS from the [Nucleotide Submission Portal]({{ site.nuc_portal_url }}?kind=other_small).
