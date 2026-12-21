@@ -27,6 +27,12 @@ description: >- # this means to ignore newlines until "baseurl:"
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://www.ddbj.nig.ac.jp" # the base hostname & protocol for your site, e.g. http://example.com
 
+# 塩基配列 Submission Portal（NSSS・MSS の入り口）の URL。ページには直接書かず、{{ site.nuc_portal_url }} で使う
+# （_includes/nuc-portal-entry.html）。公開前（www-dev での確認の間）は staging。main に入れるときに
+# https://submit.ddbj.nig.ac.jp/nuc/ に替える。Liquid を通らない _data/services.yml と _ddbj/index(-e).md の
+# panels にも同じ値を直接書いてあるので、そちらも一緒に替える。
+nuc_portal_url: "https://submit-staging.ddbj.nig.ac.jp/nuc/"
+
 # Build settings
 # theme: minima
 plugins:
