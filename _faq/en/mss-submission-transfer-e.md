@@ -1,6 +1,6 @@
 ---
 layout: simple
-title: How can I submit files when the files are too large or too many to upload from the MSS form?
+title: How can I submit files when the files are too large or too many to upload from the browser to the Nucleotide Submission Portal?
 category: faq
 db:
   - ddbj
@@ -10,4 +10,4 @@ date: 2022-06-17T00:00:00
 lang: en
 ---
 
-If you are unable to upload submission files from the MSS form, please [upload the files by SFTP](/upload-e.html).
+Uploading from the browser is limited to 1 GB in total. If your files exceed 1 GB, [upload the files by SFTP](/upload-e.html) and import them with "Import from SFTP" of the [Nucleotide Submission Portal](/ddbj/submission-e.html#accept) (see [File format for uploading to SFTP server](/ddbj/mss-e.html#sftpmss)).

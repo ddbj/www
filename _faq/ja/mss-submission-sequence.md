@@ -11,5 +11,6 @@ lang: ja
 ---
 
 いいえ、配列ファイルのみでは登録できません。アノテーションファイルが必要です。    
+ただし、一部の登録区分では、[塩基配列 Submission Portal](/ddbj/submission.html#accept) に塩基配列ファイルをアップロードし、必要事項をウェブフォームで入力することで、アノテーションファイルを作成できます。    
 [配列ファイル形式](/ddbj/file-format.html#sequence)、[アノテーションファイル形式](/ddbj/file-format.html#annotation)をご確認ください。    
 [こちら](/ddbj/file-format.html#sample)のサイトで、サンプルアノテーションをご覧ください。
