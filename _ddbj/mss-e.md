@@ -36,9 +36,9 @@ Before submission, read "[Submission of research data from human subjects](/poli
 
 </div>
 
-## Overview  {#outline}
+{% include nuc-portal-entry.html lang="en" body="To start a new submission, go to the Nucleotide Submission Portal and upload the submission files you have prepared. For some submission categories, you can complete the submission without preparing the submission files yourself, just by uploading sequence files and filling in a web form." %}
 
-{% include nuc-portal-entry.html lang="en" %}
+## Overview  {#outline}
 
 Mass Submission System (MSS) is the service to accept relatively large scale nucleotide sequence data (not reads) through sending text files.
 The nucleotide sequence data belonging to <span class="red">either of the following cases</span> should be submitted via MSS,

@@ -5,6 +5,7 @@
     lang    ja（既定）または en
     heading 見出しの文（省くと「NSSS と MSS への入り口は…統合されました」）
     short   true にすると、見出しとボタンだけにする（説明の文を出さない）
+    body    説明の文（省くと既定の文。short=true なら出さない）
     query   リンクの後ろに付ける文字（例 "?kind=other_small"）
   リンク先は _config.yml の nuc_portal_url。ページには URL を直接書かない。
 {%- endcomment -%}
@@ -15,7 +16,7 @@
 {% if nuc_lang == "en" -%}
 **{{ include.heading | default: "The entry points to NSSS and MSS have been unified into the Nucleotide Submission Portal" }}**
 {% unless include.short %}
-Start a new submission at the Nucleotide Submission Portal. For some submission categories, you can complete the submission just by uploading sequence files and filling in a web form.
+{{ include.body | default: "Start a new submission at the Nucleotide Submission Portal. For some submission categories, you can complete the submission just by uploading sequence files and filling in a web form." }}
 {% endunless %}
 <div class="start-button" markdown="1">
 
@@ -25,7 +26,7 @@ Start a new submission at the Nucleotide Submission Portal. For some submission 
 {%- else -%}
 **{{ include.heading | default: "NSSS と MSS への入り口は「塩基配列 Submission Portal」に統合されました" }}**
 {% unless include.short %}
-新規登録は、塩基配列 Submission Portal から開始してください。一部の登録区分では、塩基配列ファイルをアップロードし、必要事項をウェブフォームで入力するだけで登録手続きが行えます。
+{{ include.body | default: "新規登録は、塩基配列 Submission Portal から開始してください。一部の登録区分では、塩基配列ファイルをアップロードし、必要事項をウェブフォームで入力するだけで登録手続きが行えます。" }}
 {% endunless %}
 <div class="start-button" markdown="1">
 

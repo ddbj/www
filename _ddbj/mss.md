@@ -31,9 +31,9 @@ related_pages:
 ヒトを対象とした研究データを登録する場合は[「ヒトを対象とした研究データの登録について」](/policies.html#submission-of-human-data)をご覧ください。
 </div>
 
-## 概要  {#outline}
+{% include nuc-portal-entry.html lang="ja" body="新規登録を行う場合には、塩基配列 Submission Portal に移動し、作成した登録ファイルをアップロードしてください。一部の登録区分では、自分で登録ファイルを作成しなくても、塩基配列ファイルをアップロードし必要事項をウェブフォームに入力するだけで登録手続きが行えます。" %}
 
-{% include nuc-portal-entry.html lang="ja" %}
+## 概要  {#outline}
 
 Mass Submission System (MSS) は、比較的大規模な塩基配列データ (reads ではない) をファイル送付により登録するサービスです。
 <span class="red">以下の何れかに該当する場合</span>、[Web 版塩基配列登録システム](/ddbj/web-submission.html) (DDBJ Nucleotide Sequence Submission System, 略称 NSSS) では対応できません。
