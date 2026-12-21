@@ -38,8 +38,6 @@ related_pages:
 
 Web 版塩基配列登録システム (DDBJ Nucleotide Sequence Submission System, 略称 NSSS) は、アノテーションをつけた塩基配列を Web 経由で登録できるシステムです。
 
-{% include nuc-portal-entry.html lang="ja" heading="新規登録は、塩基配列 Submission Portal から開始してください" short=true query="?kind=other_small" %}
-
 ### <span class="red">NSSS ではなく</span> MSS で登録すべきデータ {#MSS}
 
 NSSS は、下記の配列データに対応できません。    
@@ -108,3 +106,14 @@ BioProject/BioSample との連携のために [DBLINK](/ddbj/flat-file.html#DBLI
   - アクセッション番号を取得済のデータの修正については [DDBJ 更新依頼フォーム](https://forms.gle/mcQaJshvAKRdggz16)よりご連絡ください。
   - 入力途中でのトラブルは、"Submission ID" とともに、[お問い合わせフォーム](https://forms.gle/zV4cYCnRCefd4FSz9)よりご連絡ください。
 
+## 登録を開始する {#start}
+
+新規登録をするには、NSSS に移動し **\[Create new submission\]** ボタンを押してください。
+
+<div class="start-button" markdown="1">
+
+**[Web 版塩基配列登録システム (NSSS) に移動](https://ddbj.nig.ac.jp/submission)**
+
+</div>
+
+{% include nuc-portal-entry.html lang="ja" heading="新規登録は、塩基配列 Submission Portal から開始してください" short=true query="?kind=other_small" %}

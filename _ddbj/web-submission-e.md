@@ -37,8 +37,6 @@ Before submission, read ["Submission of research data from human subjects"](/pol
 
 DDBJ Nucleotide Sequence Submission System, NSSS for short, is a web-based submission tool for the assembled nucleotide sequences with appropriate annotation.
 
-{% include nuc-portal-entry.html lang="en" heading="Start a new submission at the Nucleotide Submission Portal" short=true query="?kind=other_small" %}
-
 ### Sequence Data to be submitted via MSS, <span class="red">NOT NSSS</span> {#MSS}
 
 NSSS cannot accept either of the following sequence data.    
@@ -105,3 +103,15 @@ the following cases are included, but not limited to them.
   - This system accepts only new submissions. DO NOT send update request via this system.  
   - Regarding the update request after you have got accession number(s), contact us via the [Data Update form](https://forms.gle/txmEtADnPpY2rnjKA).
   - If you encounter any problem during submission, please contact us with "Submission ID" through [contact form](https://forms.gle/ZXteuEPM4SSm5HUt8).
+
+## Start a submission {#start}
+
+To start a new submission, go to NSSS and click the **\[Create new submission\]** button.
+
+<div class="start-button" markdown="1">
+
+**[Go to the Nucleotide Sequence Submission System (NSSS)](https://ddbj.nig.ac.jp/submission)**
+
+</div>
+
+{% include nuc-portal-entry.html lang="en" heading="Start a new submission at the Nucleotide Submission Portal" short=true query="?kind=other_small" %}
