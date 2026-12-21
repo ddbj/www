@@ -200,8 +200,10 @@ See [Nucleotide Sequences](/ddbj/sequence-e.html ) in detail.
 
 ### 1 Data Submission  {#accept}
 
+{% include nuc-portal-entry.html lang="en" %}
+
 #### (A) Nucleotide Sequence Submission System (NSSS) 
-DDBJ generally recommends you to use [Nucleotide Sequence Submission System](/ddbj/web-submission-e.html).
+For a small number of sequences, DDBJ generally recommends you to use [Nucleotide Sequence Submission System](/ddbj/web-submission-e.html). Select "Other genes (a few sequences)" at the Nucleotide Submission Portal to proceed to NSSS.
 
 #### (B) Mass Submission System (MSS)    
 

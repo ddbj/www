@@ -122,8 +122,10 @@ DDBJ から塩基配列を公開する際には、登録情報を DDBJ の定め
 
 ### 1.塩基配列登録受付  {#accept}
 
+{% include nuc-portal-entry.html lang="ja" %}
+
 #### (A) 塩基配列登録システム (NSSS) を利用  
-Web経由の[塩基配列登録システムに](/ddbj/web-submission.html)よる登録をお勧めしております。
+少数の配列は、Web 経由の[塩基配列登録システム](/ddbj/web-submission.html)による登録をお勧めしております。塩基配列 Submission Portal で「その他の遺伝子（少数の配列）」を選択すると、NSSS に進めます。
 
 #### (B) Mass Submission System (MSS) を利用    
 
