@@ -200,7 +200,7 @@ See [Nucleotide Sequences](/ddbj/sequence-e.html ) in detail.
 
 ### 1 Data Submission  {#accept}
 
-{% include nuc-portal-entry.html lang="en" heading="Nucleotide sequences can be submitted to DDBJ through the Nucleotide Submission Portal." body="As with the Mass Submission System (MSS), you can submit by uploading the submission files you have prepared. You can also complete the submission without preparing submission files, just by uploading sequence files and working on the screens. You can also start a submission with the Nucleotide Sequence Submission System (NSSS), suited to small submissions, or with DFAST, the automatic annotation and submission service for prokaryotes, from the Portal." %}
+{% include nuc-portal-entry.html lang="en" heading="Nucleotide sequences can be submitted to DDBJ through the Nucleotide Submission Portal." body="As with the Mass Submission System (MSS), you can submit by uploading the submission files you have prepared. For some submission categories, you can also complete the submission without preparing submission files, just by uploading sequence files and working on the screens. You can also start a submission with the Nucleotide Sequence Submission System (NSSS), suited to small submissions, or with DFAST, the automatic annotation and submission service for prokaryotes, from the Portal." %}
 
 #### (A) Nucleotide Sequence Submission System (NSSS) 
 For a small number of sequences, DDBJ generally recommends you to use [Nucleotide Sequence Submission System](/ddbj/web-submission-e.html). Select "Other genes (a few sequences)" at the Nucleotide Submission Portal to proceed to NSSS.
