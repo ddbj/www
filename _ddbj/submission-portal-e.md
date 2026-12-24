@@ -80,4 +80,4 @@ For how to use the screens and guides for each kind of data, see [Getting starte
 - Questions about the submitted data (review, release, accession numbers, etc.): mass@ddbj.nig.ac.jp
 - Questions about using the Nucleotide Submission Portal, and error reports: dfast@nig.ac.jp
 
-Please include your NSUB-ID (before Submit, the temporary number shown on the screen).
+Please include your NSUB-ID. Before Submit, paste the URL of the Submission page, or include your DDBJ account name and the Submission name.

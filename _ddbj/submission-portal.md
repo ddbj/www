@@ -80,4 +80,4 @@ related_pages:
 - 登録内容（査定・公開・アクセッション番号など）に関するお問い合わせ: mass@ddbj.nig.ac.jp
 - 塩基配列 Submission Portal の使い方や不具合に関するお問い合わせ: dfast@nig.ac.jp
 
-NSUB-ID（Submit 前は画面に表示される仮の番号）を添えてご連絡ください。
+NSUB-ID を添えてご連絡ください。Submit 前は、Submission のページの URL を貼り付けるか、DDBJ アカウント名と Submission の名前を添えてください。
