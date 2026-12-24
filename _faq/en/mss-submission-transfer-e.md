@@ -10,4 +10,4 @@ date: 2022-06-17T00:00:00
 lang: en
 ---
 
-Uploading from the browser is limited to 1 GB in total. If your files exceed 1 GB, [upload the files by SFTP](/upload-e.html) and import them with "Import from SFTP" of the [Nucleotide Submission Portal](/ddbj/submission-e.html#accept) (see [File format for uploading to SFTP server](/ddbj/mss-e.html#sftpmss)).
+Uploading from the browser is limited to 1 Gbyte in total. If your files exceed 1 Gbyte, [upload the files by SFTP](/upload-e.html) and import them with "Import from SFTP" of the [Nucleotide Submission Portal](/ddbj/submission-e.html#accept) (see [File format for uploading to SFTP server](/ddbj/mss-e.html#sftpmss)).
