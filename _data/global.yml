@@ -6,13 +6,13 @@ top_news:
       path: 2026-11-16.html
     - title: ヒトデータの登録に必要なDBCLSへのデータ提供申請の手続きに2か月以上かかっています
       path: 2026-11-27
-    - title: <span class="red">[JGA/AGD SFTP 以外復旧]</span> 生命情報・DDBJ センター年末年始休業のお知らせ
+    - title: 生命情報・DDBJ センター年末年始休業のお知らせ
       path: 2026-12-03
     - title: KOBIC が INSDC に Associate Member として加盟しました
       path: 2026-12-16
     - title: GitHub 上の DDBJ リポジトリの一時非公開について
       path: 2026-12-16_02
-    - title: (12/24 9:00-17:00) DDBJ センターの登録、検索・解析サービス停止のお知らせ
+    - title: <span class="red">[JGA/AGD SFTP 以外復旧]</span> (12/24 9:00-17:00) DDBJ センターの登録、検索・解析サービス停止のお知らせ
       path: 2026-12-18      
     - title: 微生物アノテーションパイプライン DFAST の改訂版 Web サービスのベータ版を公開しました
       path: 2026-12-22
@@ -23,13 +23,13 @@ top_news:
       path: 2026-11-16-e.html
     - title: DBCLS data submission applications required for human data submission are taking more than two months
       path: 2026-11-27-e
-    - title: <span class="red">[All services restored except for JGA/AGD SFTP]</span> Suspension of DDBJ Center activity during the New Year Holidays
+    - title: Suspension of DDBJ Center activity during the New Year Holidays
       path: 2026-12-03-e
     - title: KOBIC joins the INSDC as an Associate Member
       path: 2026-12-16-e
     - title: Temporary Restriction of Public Access to DDBJ Repositories on GitHub
       path: 2026-12-16_02-e
-    - title: (24th December 9:00 - 17:00(JST)) Suspension of DDBJ services due to NIG supercomputer maintenance
+    - title: <span class="red">[All services restored except for JGA/AGD SFTP]</span> (24th December 9:00 - 17:00(JST)) Suspension of DDBJ services due to NIG supercomputer maintenance
       path: 2026-12-18-e
     - title: Beta release of the revised web service of DFAST, a microbial genome annotation pipeline
       path: 2026-12-22-e
