@@ -218,11 +218,11 @@ c. Draft genome sequences of chromosomes from a eukaryotic isolate, and assemble
 
 Submitters can transfer the submission files from the Nucleotide Submission Portal by either one of the methods indicated below.
 
-- Uploading from browser (up to 1 GB in total)
+- Uploading from browser (up to 1 Gbyte in total)
 - Importing by specifying the [DFAST](https://dfast.ddbj.nig.ac.jp/) job ID
     - When you have created the submission files in DFAST
 - Importing the files which have been transferred to SFTP server
-    - Select this method when the total size of the submission files exceeds 1 GB (up to 20 GB in total for the nucleotide sequence files). You need [public/private key pair](/ddbj-account-e.html#generate-key-pair) to use SFTP. First, [register a public key](/account-e.html#register-public-key) to your account, and then upload the files according to ["Data upload"](/upload-e.html).
+    - Select this method when the total size of the submission files exceeds 1 Gbyte (up to 20 Gbyte in total for the nucleotide sequence files). You need [public/private key pair](/ddbj-account-e.html#generate-key-pair) to use SFTP. First, [register a public key](/account-e.html#register-public-key) to your account, and then upload the files according to ["Data upload"](/upload-e.html).
     - Read the description below
 - When you have created the submission files with the tools of the Nucleotide Submission Portal, you can Submit them directly from the tool page.
 
@@ -240,7 +240,7 @@ Submitters can transfer the submission files from the Nucleotide Submission Port
     - An annotation file and a nucleotide sequence file must comprise a pair. The system determines as a pair whose filenames without the extension has the same name.
     - Use only alphanumeric characters, hyphens (-), underscores (_) and periods (.) in file names. Spaces and the following symbols cannot be used: <code>/ \ : * ? " &lt; &gt; | $ &#96; ; &amp; ' ( ) [ ] { } ! # % ^ ~</code>. Do not use multibyte characters such as Japanese.
 - Files compressed with gzip (<span style="background-color: #e8e8e8;">.gz</span>) or bzip2 (<span style="background-color: #e8e8e8;">.bz2</span>) can be imported as they are. Archives that bundle multiple files, such as tar or zip, are not supported, so compress each file separately (e.g. genome1.ann and genome1.fasta.gz).
-- The size that can be imported is up to 1 GB in total for the annotation files and up to 20 GB in total for the nucleotide sequence files (both in uncompressed size).
+- The size that can be imported is up to 1 Gbyte in total for the annotation files and up to 20 Gbyte in total for the nucleotide sequence files (both in uncompressed size).
 
 ## Review of the submission files   {#review}
 [Upload the submission files to the Nucleotide Submission Portal](/ddbj/mss-e.html#sendfiles), check the validation results, and then Submit.
