@@ -28,7 +28,7 @@ Some large initiatives are represented by more than one layer of umbrella projec
 
 ## Cases requiring project registration {#project-registration}
 
-Please check whether a project registration is necessary for your data submission at[submission navigation](/submission-navigation-e.html).
+Please check whether a project registration is necessary for your data submission at[submission navigation](https://bsi.nig.ac.jp/submit).
 
 ## Submit a new BioProject submission  {#new-bioproject-submission}
 

@@ -231,7 +231,7 @@ After submitting the metadata, validate the data files. Click the link "Validate
 ### Analysis (optional)  {#analysis}
 
 You may submit data files derived from raw reads to Analysis when there is no appropriate database to submit the derived data. Please note that Analysis is not shared with NCBI and EBI.  
-Please check appropriate databases in "[Submission Navigation](/submission-navigation-e.html)" and "[Databases and Data Submission Systems](/submission-e.html)".
+Please check appropriate databases in "[Submission Navigation](https://bsi.nig.ac.jp/submit)" and "[Databases and Data Submission Systems](/submission-e.html)".
 
 Create Analyses and enter their content. Unnecessary Analysis can be deleted by [Delete].
 

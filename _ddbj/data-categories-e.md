@@ -153,4 +153,4 @@ See also [TPA Submission Guidelines](/ddbj/tpa-table-e.html).
 
   - [Steps of genome sequencing, categories of sequence data and their correspondences](/ddbj/genome-e.html)
   - [Steps of transcriptome project, categories of sequence data and their correspondences](/ddbj/transcriptome-e.html)
-  - [Navigation](/submission-navigation-e.html)
+  - [Navigation](https://bsi.nig.ac.jp/submit)

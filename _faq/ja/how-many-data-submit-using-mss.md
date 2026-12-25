@@ -14,6 +14,6 @@ lang: ja
 
 [Mass Submission System](/ddbj/mss.html) (MSS) は件数が多い場合は もちろん、１件でも多数の feature を持つ場合、長大な配列の場合に適しています。    
 件数に制限はありませんし、件数以外の要素で MSS の利用が必須な場合があります。    
-[登録ナビゲーション](/submission-navigation.html ) でご確認ください。    
+[登録ナビゲーション](https://bsi.nig.ac.jp/submit) でご確認ください。    
 詳細は[塩基配列登録の流れ](/ddbj/submission.html#workflow )をご参照ください。    
 

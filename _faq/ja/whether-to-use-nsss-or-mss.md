@@ -14,7 +14,7 @@ lang: ja
 [Mass Submission System (MSS)](/ddbj/mss.html)では DDBJ の記述ルールに則った登録ファイルを登録者側で作成していただきます。    
 塩基配列登録システムは全てのデータに対応している訳ではありませんので、MSS を利用した登録が必須な場合があります。    
 
-[登録ナビゲーション](/submission-navigation.html ) でご確認ください。    
+[登録ナビゲーション](https://bsi.nig.ac.jp/submit) でご確認ください。    
 詳細は[塩基配列登録の流れ](/ddbj/submission.html#workflow )をご参照ください。    
 双方の特徴をご理解いただき、登録システムをご選択ください。
 

@@ -243,7 +243,7 @@ Analysis (任意) が不要な場合は [Submit/Update DRA metadata] でメタ�
 ### Analysis (任意) {#analysis}
 
 DRA Run に関連するデータで登録先データベースがないデータを Analysis に登録することができます。Analysis は NCBI と EBI で共有していません。
-登録先データベースは[登録ナビゲーション](/submission-navigation.html)と[データベースと登録窓口一覧](/submission.html)で確認してください。
+登録先データベースは[登録ナビゲーション](https://bsi.nig.ac.jp/submit)と[データベースと登録窓口一覧](/submission.html)で確認してください。
 
 Analysis を作成後、それぞれの Analysis について内容を記入します。不要な Analysis は [Delete] ボタンで削除します。
 

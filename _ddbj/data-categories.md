@@ -123,4 +123,4 @@ DDBJ/ENA/GenBank では, 既報のプライマリーエントリに記載され�
 
   - [Genome Project の各段階と登録データの種別](/ddbj/genome.html)
   - [Transcriptome Project の各段階と登録データの種別](/ddbj/transcriptome.html)
-  - [登録ナビゲーション](/submission-navigation.html)
+  - [登録ナビゲーション](https://bsi.nig.ac.jp/submit)

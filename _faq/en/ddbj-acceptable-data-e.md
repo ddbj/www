@@ -12,7 +12,7 @@ lang: en
 
 See [Databases and Data Submission Systems](/submission-e.html ) and [Categories for Sequence Data](/insdc/data-categories-e.html ).    
 
-If you are not sure to which category your sequence data should be submitted, use [Submission navigation](/submission-navigation-e.html ).    
+If you are not sure to which category your sequence data should be submitted, use [Submission navigation](https://bsi.nig.ac.jp/submit).    
 See the following sites for detail and relationships of data types. 
 
   - [Data Submission from Genome Project](/ddbj/genome-e.html )
