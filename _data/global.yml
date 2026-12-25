@@ -12,7 +12,7 @@ top_news:
       path: 2026-12-16
     - title: GitHub 上の DDBJ リポジトリの一時非公開について
       path: 2026-12-16_02
-    - title: <span class="red">[JGA/AGD SFTP 以外復旧]</span> (12/24 9:00-17:00) DDBJ センターの登録、検索・解析サービス停止のお知らせ
+    - title: <span class="red">[AGD SFTP 以外復旧]</span> (12/24 9:00-17:00) DDBJ センターの登録、検索・解析サービス停止のお知らせ
       path: 2026-12-18      
     - title: 微生物アノテーションパイプライン DFAST の改訂版 Web サービスのベータ版を公開しました
       path: 2026-12-22
@@ -29,7 +29,7 @@ top_news:
       path: 2026-12-16-e
     - title: Temporary Restriction of Public Access to DDBJ Repositories on GitHub
       path: 2026-12-16_02-e
-    - title: <span class="red">[All services restored except for JGA/AGD SFTP]</span> (24th December 9:00 - 17:00(JST)) Suspension of DDBJ services due to NIG supercomputer maintenance
+    - title: <span class="red">[All services restored except for AGD SFTP]</span> (24th December 9:00 - 17:00(JST)) Suspension of DDBJ services due to NIG supercomputer maintenance
       path: 2026-12-18-e
     - title: Beta release of the revised web service of DFAST, a microbial genome annotation pipeline
       path: 2026-12-22-e
