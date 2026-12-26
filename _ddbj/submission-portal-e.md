@@ -61,7 +61,7 @@ Uploading from the browser is limited to 1 Gbyte in total. Importing from SFTP a
 ## Submission flow  {#flow}
 
 1. Create or upload the submission files at the Nucleotide Submission Portal.
-2. Follow the steps on the screen: check the validation results, confirm the contact person and the hold date, enter the application details, and Submit.
+2. Follow the steps on the screen: confirm the contact person and the hold date, check the validation results, enter the application details, and Submit.
 3. An NSUB-ID (the submission receipt number) is issued, and you receive an acknowledgement email.
 4. Annotators check the submitted files. If you are asked to correct them, submit the corrected files from the Submission page of the Nucleotide Submission Portal.
 5. If there are no problems, accession numbers are issued and sent to the contact person.
