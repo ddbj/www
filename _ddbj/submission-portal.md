@@ -36,7 +36,7 @@ related_pages:
 | お手元のデータ | ホームで選択するもの | 内容 |
 |---|---|---|
 | 配列ファイル（FASTA）のみ | 「新規に塩基配列の登録を始める」で、登録する配列の種類を選択 | 種類に合ったツールが表示されます。FASTA ファイルをアップロードし、必要事項を入力すると、登録ファイルが作成されます |
-| 登録ファイル（.ann と配列ファイル） | 「登録ファイルをアップロード / Mass Submission System (MSS)」 | ブラウザからアップロードするか、SFTP サーバーに転送したファイルを「SFTP から取り込む」で取り込みます |
+| 登録ファイル（.ann と配列ファイル） | [「登録ファイルをアップロード / Mass Submission System (MSS)」]({{ site.nuc_portal_url }}#mss) | ブラウザからアップロードするか、SFTP サーバーに転送したファイルを「SFTP から取り込む」で取り込みます |
 | DFAST の解析結果 | 「DFAST のジョブ結果を取り込む」 | DFAST のジョブ ID を指定して取り込みます |
 
 上記に該当せず NSSS で小規模の塩基配列の登録を行う場合には[こちら](/ddbj/web-submission.html)をご参照ください。
@@ -48,7 +48,7 @@ related_pages:
 - SARS-CoV-2 など一部のウイルスゲノム
 - 転写産物のアセンブリ配列（TSA）
 - マーカー遺伝子（COI, 16S rRNA, ITS など）
-- その他の遺伝子（少数の配列）: Web 版塩基配列登録システム (NSSS) に進みます
+- その他の遺伝子（少数の配列）: [Web 版塩基配列登録システム (NSSS)](/ddbj/web-submission.html) に進みます
 
 アップロードできるファイルの大きさは、ブラウザからは合計 1 Gbyte まで、SFTP からの取り込みでは塩基配列ファイルが合計 20 Gbyte までです。詳しくは MSS の[登録ファイル送付方法](/ddbj/mss.html#sendfiles)をご覧ください。
 
@@ -60,7 +60,9 @@ related_pages:
 
 ## 登録の流れ  {#flow}
 
-1. 塩基配列 Submission Portal で、登録ファイルを作成またはアップロードします。
+NSSS で登録する場合は、流れが異なります。[Web 版塩基配列登録システム (NSSS)](/ddbj/web-submission.html) のページをご覧ください。
+
+1. 塩基配列 Submission Portal で、目的にあったツールを選び登録ファイルを作成またはあらかじめ作成した登録ファイルをアップロードします。
 2. 画面の手順に沿って、コンタクトパーソンと公開予定日の確定、検証結果の確認、登録の申請内容の入力を行い、Submit します。
 3. 登録の受付番号（NSUB-ID）が発行され、受付のメールが届きます。
 4. 提出されたファイルを査定者がチェックします。修正を依頼された場合は、塩基配列 Submission Portal の Submission のページから修正したファイルを提出してください。
@@ -73,13 +75,22 @@ related_pages:
 
 コンタクトパーソン、データ種別、公開予定日のすべてが同じファイルは、1 つの Submission にまとめて申し込めます。いずれかが異なるファイルは、別々の Submission に分かれます（MSS の[同一 Submission での申し込み条件](/ddbj/mss.html#submission)と同じです）。Submit しないまま 30 日を過ぎたファイルは消去されます。
 
+## DDBJ Validator によるファイルの検証  {#validator}
+
+[DDBJ Validator (Beta)](https://github.com/ddbj/ddbj-validator) は、DDBJ (DNA Data Bank of Japan) に登録するアノテーションファイル（.ann）と塩基配列 FASTA ファイル（.fasta）の構文や整合性を検証・自動修正するためのコマンドラインツールです。
+DDBJ の既存チェックツールである jParser による構文チェック、transChecker による CDS アミノ酸翻訳機能に加え、Taxonomy に依存した確認や INSDC Minimal Specifications で定められた要件を検証する機能を提供しています。
+
+- [https://github.com/ddbj/ddbj-validator](https://github.com/ddbj/ddbj-validator)
+
+登録ファイルは、塩基配列 Submission Portal にアップロードしたときに自動で検証されます。アップロードの前に手元で確かめたい場合は、DDBJ が提供する[データファイル用チェックツール](/ddbj/mss.html#prep-4)を利用できます。
+
 ## 使い方の手引き  {#guide}
 
 画面の使い方と登録データの種類ごとの手引きは、塩基配列 Submission Portal の[はじめての方へ]({{ site.nuc_portal_url }}guide/start)をご覧ください。
 
 ## お問い合わせ  {#contact}
 
-- 登録内容（査定・公開・アクセッション番号など）に関するお問い合わせ: mass@ddbj.nig.ac.jp
-- 塩基配列 Submission Portal の使い方や不具合に関するお問い合わせ: dfast@nig.ac.jp
+- 登録内容（査定・公開・アクセッション番号など）に関するお問い合わせ: mass @ ddbj.nig.ac.jp
+- 塩基配列 Submission Portal の使い方や不具合に関するお問い合わせ: dfast @ nig.ac.jp
 
 NSUB-ID または画面の URL・Job ID など問い合わせ対象を判別できる情報を添えてご連絡ください。
