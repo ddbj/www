@@ -82,7 +82,7 @@ DDBJ の既存チェックツールである jParser による構文チェック
 
 - [https://github.com/ddbj/ddbj-validator](https://github.com/ddbj/ddbj-validator)
 
-登録ファイルは、塩基配列 Submission Portal にアップロードしたときに自動で検証されます。アップロードの前に手元で確かめたい場合は、DDBJ が提供する[データファイル用チェックツール](/ddbj/mss.html#prep-4)を利用できます。
+登録ファイルは、塩基配列 Submission Portal にアップロードしたときに自動で検証されます。[DDBJ Validator のレポジトリ](https://github.com/ddbj/ddbj-validator)の手順にしたがって、アップロードの前に手元で確かめることもできます。
 
 ## 使い方の手引き  {#guide}
 

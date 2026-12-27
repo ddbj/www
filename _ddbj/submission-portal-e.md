@@ -82,7 +82,7 @@ In addition to the syntax check of jParser and the CDS amino acid translation of
 
 - [https://github.com/ddbj/ddbj-validator](https://github.com/ddbj/ddbj-validator)
 
-The submission files are validated automatically when you upload them to the Nucleotide Submission Portal. If you would like to check the files on your computer before uploading, you can use the [validation tools for data files](/ddbj/mss-e.html#prep-4) provided by DDBJ.
+The submission files are validated automatically when you upload them to the Nucleotide Submission Portal. You can also check the files on your computer before uploading, by following the instructions in the [DDBJ Validator repository](https://github.com/ddbj/ddbj-validator).
 
 ## Guides  {#guide}
 
