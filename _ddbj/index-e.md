@@ -8,7 +8,7 @@ panels:
 # url は _config.yml の nuc_portal_url と同じ値（front matter は Liquid を通らないので直接書く）。公開のときに一緒に替える
 - title: Nucleotide Submission Portal
   url: https://submit-staging.ddbj.nig.ac.jp/nuc/
-  icon: ../assets/images/icon/submit.png
+  icon: ../assets/images/icon/submission-portal.png
 - title: Search by keywords	
   url: http://ddbj.nig.ac.jp/arsa/	
   icon: ../assets/images/icon/services.png	
