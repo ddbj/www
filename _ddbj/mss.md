@@ -31,7 +31,7 @@ related_pages:
 ヒトを対象とした研究データを登録する場合は[「ヒトを対象とした研究データの登録について」](/policies.html#submission-of-human-data)をご覧ください。
 </div>
 
-{% include nuc-portal-entry.html lang="ja" body="新規登録を行う場合には、塩基配列 Submission Portal に移動し、作成した登録ファイルをアップロードしてください。一部の登録区分では、自分で登録ファイルを作成しなくても、塩基配列ファイルをアップロードし必要事項をウェブフォームに入力するだけで登録手続きが行えます。" %}
+{% include nuc-portal-entry.html lang="ja" query="#mss" body="新規登録を行う場合には、塩基配列 Submission Portal に移動し、作成した登録ファイルをアップロードしてください。一部の登録区分では、自分で登録ファイルを作成しなくても、塩基配列ファイルをアップロードし必要事項をウェブフォームに入力するだけで登録手続きが行えます。" %}
 
 ## 概要  {#outline}
 
@@ -97,9 +97,9 @@ table tr:hover {
 </style>
 
 <div class="mssflow">登録ファイル作成</div>
-<div class="mssflow"><a href="{{ site.nuc_portal_url }}">DDBJ アカウントで https://submit.ddbj.nig.ac.jp/ にログイン</a></div>
+<div class="mssflow"><a href="{{ site.nuc_portal_url }}">DDBJ アカウントで {{ site.nuc_portal_url }} にログイン</a></div>
 <div class="mssflow">登録ファイルをアップロード</div>
-<div class="mssflow">NSUB-ID（旧称 Mass-ID）発行・自動応答メール送付</div>
+<div class="mssflow">受付番号発行・自動応答メール送付</div>
 <div class="mssflow">査定、質問・回答をメールでやりとり</div>
 <div class="mssflow">アクセッション番号取得</div>
 <div class="mssflowend">データ公開または公開日までhold</div>
@@ -134,7 +134,7 @@ table tr:hover {
 - 原核生物ゲノムのアノテーションファイル作成には、[**DFAST (DDBJ Fast Annotation and Submission Tool)**](https://dfast.ddbj.nig.ac.jp/) の利用を推奨しています。
   - [DFAST を利用した登録ファイルの作成](/ddbj/mss.html#mssdfast)をお読みいただき、登録ファイルを取得してください。
 - [全長規模のゲノム配列](/ddbj/genome.html)で source と assembly_gap 以外の biological feature の記載を行わない場合のアノテーションファイルの作成には、[塩基配列 Submission Portal]({{ site.nuc_portal_url }}) のツールの利用を推奨しています。
-  - [遺伝子アノテーションのないゲノムの登録](/ddbj/mss.html#mssggs)をお読みください。
+  - [Submission Portalの利用案内ページ](/ddbj/submission-portal.html)をお読みください。
 - [全長規模のゲノム配列](/ddbj/genome.html)では　source と assembly_gap 以外の biological feature の記載は任意ですが、過去に登録例がない新規性の高い種が対象の場合、最低でも１つのゲノムに代表としてアノテーションの記載が必要です。
 - [全長規模のゲノム配列](/ddbj/genome.html)でアノテーションを記載する場合は、[BioSample](/biosample/index.html) の登録時に [locus_tag prefix](/ddbj/qualifiers.html#locus_tag) の取得が必要です。
 - [TSA](/ddbj/tsa.html) では source と assembly_gap 以外の biological feature の記載は任意であり、基本的には不要です。
@@ -170,13 +170,13 @@ OS: Linux
 - SCP/SFTP 転送を利用いただくには、[アカウントへの公開鍵の登録](/key.html#register-public-key)が必要です。ファイル転送手順につきましては、「[データのアップロード](/upload.html)」をご参照ください。
 
 ## 登録申し込み  {#submission}
-[塩基配列 Submission Portal]({{ site.nuc_portal_url }}) の「登録ファイルをアップロード / Mass Submission System (MSS)」から、登録ファイルをアップロードしてください。アップロードしたファイルの検証結果を確認し、必要事項を入力して Submit すると、申し込みが完了します。
+[塩基配列 Submission Portal]({{ site.nuc_portal_url }}#mss) の「登録ファイルをアップロード / Mass Submission System (MSS)」から、登録ファイルをアップロードしてください。アップロードしたファイルの検証結果を確認し、必要事項を入力して Submit すると、申し込みが完了します。
 
 単一の申し込み（Submission）にまとめられるのは、以下の条件を全て満たすエントリセットのみです。条件の異なるファイルをまとめてアップロードした場合は、条件ごとに別々の Submission に分かれます。
 
-Submit が完了しますと、当該登録に対して NSUB-ID（旧称 Mass-ID）が発行されます。DDBJ から送信されますメールのヘッダーには NSUB-ID（[DDBJ:NSUB000001]）が表示されますので、返信される際には、メールヘッダの NSUB-ID を維持して下さい。
+Submit が完了しますと、当該登録に対して受付番号（NSUB-ID）が発行されます。DDBJ から送信されますメールのヘッダーには NSUB-ID（[DDBJ:NSUB000001]）が表示されますので、返信される際には、メールヘッダの NSUB-ID を維持して下さい。
 
-すでに旧 MSS フォームで申し込み済みの登録は、引き続き[旧 MSS フォーム](https://mss.ddbj.nig.ac.jp/)でファイルの追加・修正を行ってください（旧 MSS フォームでは、新規の申し込みはできません）。
+<span class="red">すでに旧 MSS フォームで申し込み済みの登録は、引き続き[旧 MSS フォーム](https://mss.ddbj.nig.ac.jp/)でファイルの追加・修正を行ってください（旧 MSS フォームでは、新規の申し込みはできません）。</span>
 
 同一Submissionでの申し込み条件
 : ・[コンタクトパーソン](/ddbj/submission.html#contact)が同一

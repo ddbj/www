@@ -36,7 +36,7 @@ Before submission, read "[Submission of research data from human subjects](/poli
 
 </div>
 
-{% include nuc-portal-entry.html lang="en" body="To start a new submission, go to the Nucleotide Submission Portal and upload the submission files you have prepared. For some submission categories, you can complete the submission without preparing the submission files yourself, just by uploading sequence files and filling in a web form." %}
+{% include nuc-portal-entry.html lang="en" query="#mss" body="To start a new submission, go to the Nucleotide Submission Portal and upload the submission files you have prepared. For some submission categories, you can complete the submission without preparing the submission files yourself, just by uploading sequence files and filling in a web form." %}
 
 ## Overview  {#outline}
 
@@ -104,9 +104,9 @@ table tr:hover {
 </style>
 
 <div class="mssflow">Create the submission files</div>
-<div class="mssflow"><a href="{{ site.nuc_portal_url }}">Login to https://submit.ddbj.nig.ac.jp/ with DDBJ account</a></div>
+<div class="mssflow"><a href="{{ site.nuc_portal_url }}">Login to {{ site.nuc_portal_url }} with DDBJ account</a></div>
 <div class="mssflow">Upload the submission files</div>
-<div class="mssflow">DDBJ issues an NSUB-ID (formerly Mass-ID), sends autoreply</div>
+<div class="mssflow">DDBJ issues a receipt number, sends autoreply</div>
 <div class="mssflow">Review, inquiring and answering by email</div>
 <div class="mssflow">You can obtain accession numbers</div>
 <div class="mssflowend">Release the data, or hold until specified date</div>
@@ -141,7 +141,7 @@ table tr:hover {
 - For prokaryote genome, we strongly recommend that you should use [**DFAST (DDBJ Fast Annotation and Submission Tool)**](https://dfast.ddbj.nig.ac.jp/).
   - See [DFAST: creating the submission files](/ddbj/mss-e.html#mssdfast) and obtain the submission files.
 - For [whole genome-scale sequence](/ddbj/genome-e.html), we strongly recommend that you should use the tools of the [Nucleotide Submission Portal]({{ site.nuc_portal_url }}) to create annotation files that do not describe biological features other than source and assembly_gap.
-  - See [Submission of genome sequences without gene annotation](/ddbj/mss-e.html#mssggs).
+  - See [the guide page of the Nucleotide Submission Portal](/ddbj/submission-portal-e.html).
 - For [whole genome-scale sequence](/ddbj/genome-e.html), it is optional to describe biological features except source and assembly_gap. However, in case of a novel species that have not been reported so far, it is required to describe feature annotation against at least one genome as a representative.
 - When you submit a genome with annotation, it is required to reserve [locus_tag prefix](/ddbj/qualifiers-e.html#locus_tag) at the registration of [BioSample](/biosample/index-e.html).
 - For [TSA](/ddbj/tsa-e.html) data, it is optional (basically unnecessary) to describe biological features except source and assembly_gap.
@@ -176,13 +176,13 @@ Download: [Validation tools for MSS data files](/ddbj/mss-tool-e.html)
 - If you would like to use SCP/SFTP for transferring the files to DDBJ, you also need to [register a public key](/key-e.html#register-public-key) to your DDBJ account. See "[Data upload](/upload-e.html)" for detailed descriptions how to transfer the files.
 
 ## Applying for the registration  {#submission}
-Upload the submission files from "Upload submission files / Mass Submission System (MSS)" of the [Nucleotide Submission Portal]({{ site.nuc_portal_url }}). Check the validation results of the uploaded files, fill in the necessary information, and Submit to complete the application.
+Upload the submission files from "Upload submission files / Mass Submission System (MSS)" of the [Nucleotide Submission Portal]({{ site.nuc_portal_url }}#mss). Check the validation results of the uploaded files, fill in the necessary information, and Submit to complete the application.
 
 You can include the submission data in the same application (Submission) only if they meet all the requirements shown below. If you upload files that differ in any of the requirements together, they are divided into separate Submissions for each set of requirements.
 
-An NSUB-ID (formerly Mass-ID) is issued just after you complete the Submit. The NSUB-ID (e.g. [DDBJ:NSUB000001]) is included within the subject name of the email. Please keep the subject when you reply to the email sent from DDBJ.
+A receipt number (NSUB-ID) is issued just after you complete the Submit. The NSUB-ID (e.g. [DDBJ:NSUB000001]) is included within the subject name of the email. Please keep the subject when you reply to the email sent from DDBJ.
 
-For submissions that have already been applied for through the previous MSS form, continue to use the [previous MSS form](https://mss.ddbj.nig.ac.jp/) to add or correct the files (the previous MSS form does not accept new applications).
+<span class="red">For submissions that have already been applied for through the previous MSS form, continue to use the [previous MSS form](https://mss.ddbj.nig.ac.jp/) to add or correct the files (the previous MSS form does not accept new applications).</span>
 
 Requirements that you can include the same application
 : &#x00B7; All submission files have the same contact person
