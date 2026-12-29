@@ -36,7 +36,7 @@ Before submission, read "[Submission of research data from human subjects](/poli
 
 </div>
 
-{% include nuc-portal-entry.html lang="en" query="#mss" body="To start a new submission, go to the Nucleotide Submission Portal and upload the submission files you have prepared. For some submission categories, you can complete the submission without preparing the submission files yourself, just by uploading sequence files and filling in a web form." %}
+{% include nuc-portal-entry.html lang="en" query="#mss" body="To start a new submission, go to the nucleotide submission page and upload the submission files you have prepared. For some submission categories, you can complete the submission without preparing the submission files yourself, just by uploading sequence files and filling in a web form." %}
 
 ## Overview  {#outline}
 
@@ -123,7 +123,7 @@ table tr:hover {
   - The tab delimited text file that contains metadata (submitters, reference) and annotation (Feature/Qualifier)
     see [Submission file format：Annotation file](/ddbj/file-format-e.html#annotation)
   - For the prokaryote genome, you [can create the files with gene annotation by using DFAST(DDBJ Fast Annotation and Submission Tool)](/ddbj/mss-e.html#mssdfast).
-  - For the genome sequences, you [can create the files without gene annotation by using the tools of the Nucleotide Submission Portal](/ddbj/mss-e.html#mssggs).
+  - For the genome sequences, you [can create the files without gene annotation by using the tools of the nucleotide submission page](/ddbj/mss-e.html#mssggs).
 - AGP file（only in case of [CON](/ddbj/con-e.html) entries)
   - <span class="red">**[Caution] DDBJ currently terminated accepting new submissions.** </span>
   - The tab delimited text file to construct CON sequence that contains the order, orientation, and type of each piece entry.
@@ -140,8 +140,8 @@ table tr:hover {
 - [User guide of annotation file](https://www.ddbj.nig.ac.jp/ddbj/file-format-e.html)
 - For prokaryote genome, we strongly recommend that you should use [**DFAST (DDBJ Fast Annotation and Submission Tool)**](https://dfast.ddbj.nig.ac.jp/).
   - See [DFAST: creating the submission files](/ddbj/mss-e.html#mssdfast) and obtain the submission files.
-- For [whole genome-scale sequence](/ddbj/genome-e.html), we strongly recommend that you should use the tools of the [Nucleotide Submission Portal]({{ site.nuc_portal_url }}) to create annotation files that do not describe biological features other than source and assembly_gap.
-  - See [the guide page of the Nucleotide Submission Portal](/ddbj/submission-portal-e.html).
+- For [whole genome-scale sequence](/ddbj/genome-e.html), we strongly recommend that you should use the tools of the [nucleotide submission page]({{ site.nuc_portal_url }}) to create annotation files that do not describe biological features other than source and assembly_gap.
+  - See [the guide to the nucleotide submission page](/ddbj/submission-portal-e.html).
 - For [whole genome-scale sequence](/ddbj/genome-e.html), it is optional to describe biological features except source and assembly_gap. However, in case of a novel species that have not been reported so far, it is required to describe feature annotation against at least one genome as a representative.
 - When you submit a genome with annotation, it is required to reserve [locus_tag prefix](/ddbj/qualifiers-e.html#locus_tag) at the registration of [BioSample](/biosample/index-e.html).
 - For [TSA](/ddbj/tsa-e.html) data, it is optional (basically unnecessary) to describe biological features except source and assembly_gap.
@@ -149,7 +149,7 @@ table tr:hover {
 - See the [table](#mssprjtable) to know what data type needs annotation.
 
 ### Tool for checking the submission files   {#prep-4}
-The submission files are validated automatically when you upload them to the Nucleotide Submission Portal. If you would like to check the files on your computer before uploading, you can use the software tools provided from DDBJ.
+The submission files are validated automatically when you upload them on the nucleotide submission page. If you would like to check the files on your computer before uploading, you can use the software tools provided from DDBJ.
 
 - UME (Utilities for MSS file Error check)
 The tool checks the syntax, format and amino acid translation of CDS features in [sequence file](/ddbj/file-format-e.html#sequence) and [annotation file](/ddbj/file-format-e.html#annotation). It includes both Parser and transChecker.
@@ -176,7 +176,7 @@ Download: [Validation tools for MSS data files](/ddbj/mss-tool-e.html)
 - If you would like to use SCP/SFTP for transferring the files to DDBJ, you also need to [register a public key](/key-e.html#register-public-key) to your DDBJ account. See "[Data upload](/upload-e.html)" for detailed descriptions how to transfer the files.
 
 ## Applying for the registration  {#submission}
-Upload the submission files from "Upload submission files / Mass Submission System (MSS)" of the [Nucleotide Submission Portal]({{ site.nuc_portal_url }}#mss). Check the validation results of the uploaded files, fill in the necessary information, and Submit to complete the application.
+Upload the submission files from "Upload submission files / Mass Submission System (MSS)" of the [nucleotide submission page]({{ site.nuc_portal_url }}#mss). Check the validation results of the uploaded files, fill in the necessary information, and Submit to complete the application.
 
 You can include the submission data in the same application (Submission) only if they meet all the requirements shown below. If you upload files that differ in any of the requirements together, they are divided into separate Submissions for each set of requirements.
 
@@ -216,7 +216,7 @@ c. Draft genome sequences of chromosomes from a eukaryotic isolate, and assemble
 
 ## How to upload the submission files  {#sendfiles}
 
-Submitters can transfer the submission files from the Nucleotide Submission Portal by either one of the methods indicated below.
+Submitters can transfer the submission files from the nucleotide submission page by either one of the methods indicated below.
 
 - Uploading from browser (up to 1 Gbyte in total)
 - Importing by specifying the [DFAST](https://dfast.ddbj.nig.ac.jp/) job ID
@@ -224,7 +224,7 @@ Submitters can transfer the submission files from the Nucleotide Submission Port
 - Importing the files which have been transferred to SFTP server
     - Select this method when the total size of the submission files exceeds 1 Gbyte (up to 20 Gbyte in total for the nucleotide sequence files). You need [public/private key pair](/ddbj-account-e.html#generate-key-pair) to use SFTP. First, [register a public key](/account-e.html#register-public-key) to your account, and then upload the files according to ["Data upload"](/upload-e.html).
     - Read the description below
-- When you have created the submission files with the tools of the Nucleotide Submission Portal, you can Submit them directly from the tool page.
+- When you have created the submission files with the tools of the nucleotide submission page, you can Submit them directly from the tool page.
 
 <div class="attention" markdown="1">
 ＜NOTE＞ Do not send submission files as email attachment unless there is some particular reason.
@@ -232,7 +232,7 @@ Submitters can transfer the submission files from the Nucleotide Submission Port
 
 ### File format for uploading to SFTP server  {#sftpmss}
 
-- Place the submission files in the mass directory (~/mass) on the SFTP server, or in a subdirectory under it. Choose the directory to import with "Import from SFTP" of the Nucleotide Submission Portal.
+- Place the submission files in the mass directory (~/mass) on the SFTP server, or in a subdirectory under it. Choose the directory to import with "Import from SFTP" of the nucleotide submission page.
 - Only the files directly under the chosen directory are imported. Files in its subdirectories are not imported, so place the submission files together in one directory.
 - There are some rules for the submission file name.
     - File extension of the annotation file should be <span style="background-color: #e8e8e8;">.ann</span>
@@ -243,7 +243,7 @@ Submitters can transfer the submission files from the Nucleotide Submission Port
 - The size that can be imported is up to 1 Gbyte in total for the annotation files and up to 20 Gbyte in total for the nucleotide sequence files (both in uncompressed size).
 
 ## Review of the submission files   {#review}
-[Upload the submission files to the Nucleotide Submission Portal](/ddbj/mss-e.html#sendfiles), check the validation results, and then Submit.
+[Upload the submission files on the nucleotide submission page](/ddbj/mss-e.html#sendfiles), check the validation results, and then Submit.
 
 DDBJ reviews submission files and then informs the submitter of some correction requests and/or inquiries. If there is no problem with the submitted the files, DDBJ will register the submitted data to our database and send the accession number(s) to the contact person and/or submitters by an email.
 
@@ -307,13 +307,13 @@ Finally, click "Format Check" to do the syntax check of the files.
 1. Submitting the files downloaded from DFAST
     1. In the [job management page](https://dfast.ddbj.nig.ac.jp/help_login), add checkmark to the job number that you would like to submit to DDBJ.
     1. Select "MSS" for the file format type, and click “DOWNLOAD” to download the submission files. Please check the meta information carefully. If you encounter a warning, check again and correct the metadata that you have filled (*2). If you would like to edit the annotation and meta data on a text file, download the files and open them by text editor.
-1. Specify the job ID in "Import DFAST job results" of the [Nucleotide Submission Portal]({{ site.nuc_portal_url }}). For the downloaded files, upload them from "Upload submission files / Mass Submission System (MSS)".
+1. Specify the job ID in "Import DFAST job results" of the [nucleotide submission page]({{ site.nuc_portal_url }}). For the downloaded files, upload them from "Upload submission files / Mass Submission System (MSS)".
 
 *1 You can use [DFAST](https://dfast.ddbj.nig.ac.jp/) and obtain the result of genome annotation without logging in. After you login to DFAST, you can import the job into your account by the function of "Job History" on the menu bar if you remember the job ID.
 
 *2 The function for checking the metadata in [DFAST](https://dfast.ddbj.nig.ac.jp/) is simple. You may be asked to correct the files by DDBJ curators after you submit the data.
 
 ## Submission of genome sequences without gene annotation {#mssggs}
-GGS (Genome/gene Submission Tool), which was provided as a support tool for the submission of genome sequences without gene annotation, has been integrated into the "[Nucleotide Submission Portal]({{ site.nuc_portal_url }})". You can complete the submission just by uploading sequence files and filling in a web form.
+GGS (Genome/gene Submission Tool), which was provided as a support tool for the submission of genome sequences without gene annotation, has been integrated into the [nucleotide submission page]({{ site.nuc_portal_url }}). You can complete the submission just by uploading sequence files and filling in a web form.
 
 Registration of [BioProject](/bioproject/index-e.html) and [BioSample](/biosample/index-e.html) is required in advance.

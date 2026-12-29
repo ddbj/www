@@ -1,5 +1,5 @@
 {%- comment -%}
-  塩基配列 Submission Portal への入り口の案内（枠とボタン）。NSSS・MSS の新規登録の入り口を案内するページに置く。
+  塩基配列Submissionページへの入り口の案内（枠とボタン）。NSSS・MSS の新規登録の入り口を案内するページに置く。
   使い方: {% include nuc-portal-entry.html lang="ja" %}
   引数:
     lang    ja（既定）または en
@@ -14,23 +14,23 @@
 <div class="attention portal-entry" markdown="1">
 
 {% if nuc_lang == "en" -%}
-**{{ include.heading | default: "The entry points to NSSS and MSS have been unified into the Nucleotide Submission Portal" }}**
+**{{ include.heading | default: "The entry points to NSSS and MSS have been unified into the nucleotide submission page" }}**
 {% unless include.short %}
-{{ include.body | default: "Start a new submission at the Nucleotide Submission Portal. For some submission categories, you can complete the submission just by uploading sequence files and filling in a web form." }}
+{{ include.body | default: "Start a new submission on the nucleotide submission page. For some submission categories, you can complete the submission just by uploading sequence files and filling in a web form." }}
 {% endunless %}
 <div class="start-button" markdown="1">
 
-**[Start a submission at the Nucleotide Submission Portal]({{ nuc_url }})**
+**[Start a submission on the nucleotide submission page]({{ nuc_url }})**
 
 </div>
 {%- else -%}
-**{{ include.heading | default: "NSSS と MSS への入り口は「塩基配列 Submission Portal」に統合されました" }}**
+**{{ include.heading | default: "NSSS と MSS への入り口は塩基配列Submissionページに統合されました" }}**
 {% unless include.short %}
-{{ include.body | default: "新規登録は、塩基配列 Submission Portal から開始してください。一部の登録区分では、塩基配列ファイルをアップロードし、必要事項をウェブフォームで入力するだけで登録手続きが行えます。" }}
+{{ include.body | default: "新規登録は、塩基配列Submissionページから開始してください。一部の登録区分では、塩基配列ファイルをアップロードし、必要事項をウェブフォームで入力するだけで登録手続きが行えます。" }}
 {% endunless %}
 <div class="start-button" markdown="1">
 
-**[塩基配列 Submission Portal で登録を始める]({{ nuc_url }})**
+**[塩基配列Submissionページで登録を始める]({{ nuc_url }})**
 
 </div>
 {%- endif %}

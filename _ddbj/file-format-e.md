@@ -41,7 +41,7 @@ atttgaacacacctgctgtggctgtaactctgagatgtgctaaataaaccctctt
 
 ### Format and Syntax  {#agp_format}
 
-The submission files are validated automatically when you upload them to the Nucleotide Submission Portal. If you would like to check the format on your computer before uploading, you can use [UME](/ddbj/ume-e.html) or [Parser](/ddbj/parser-e.html).
+The submission files are validated automatically when you upload them on the nucleotide submission page. If you would like to check the format on your computer before uploading, you can use [UME](/ddbj/ume-e.html) or [Parser](/ddbj/parser-e.html).
 
   - First line starts with \[\>\], followed by the Entry name at the head of each sequence.
   - Entry names must be unique in the sequence file.It is common to use clone name or isolate name as unique Entry name.
@@ -96,7 +96,7 @@ Example:Annotation file (<span class="red">Required</span>)
 
 ## Format and Syntax  {#annotation_format}
 
-The submission files are validated automatically when you upload them to the Nucleotide Submission Portal. If you would like to check the format on your computer before uploading, you can use [UME](/ddbj/ume-e.html) or [Parser](/ddbj/parser-e.html).
+The submission files are validated automatically when you upload them on the nucleotide submission page. If you would like to check the format on your computer before uploading, you can use [UME](/ddbj/ume-e.html) or [Parser](/ddbj/parser-e.html).
 
 Entry  
 : Please enter the Entry name into Entry column. Entry name has to correspond to each name in the sequence file as described at [How to Make Sequence File](#sequence).
