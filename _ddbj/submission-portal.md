@@ -1,6 +1,6 @@
 ---
 layout: tabbed_indexed_content
-title: 塩基配列 Submission Portal
+title: 塩基配列Submission
 service_name: DDBJ Annotated/Assembled Sequences
 category: ddbj
 current_tab: submission
@@ -20,20 +20,20 @@ related_pages:
 
 ## 概要  {#outline}
 
-塩基配列 Submission Portal は、塩基配列データを DDBJ に登録するためのサービスです。新規登録は、ここから開始します。
+DDBJ への塩基配列データの登録は、[塩基配列Submissionページ]({{ site.nuc_portal_url }})で行います。新規登録は、ここから開始します。
 
 - 作成済みの登録ファイル（アノテーションファイル（.ann）と FASTA 形式の配列ファイル）をアップロードして登録できます。これまでの [Mass Submission System (MSS)](/ddbj/mss.html) の申し込みフォーム（旧 MSS フォーム）に代わるものです。
 - アノテーションなしの真核・原核生物ゲノムなど一部の登録区分では、登録ファイルを作成しなくても、塩基配列ファイル（FASTA）をアップロードし、必要事項を画面で入力するだけで登録手続きが行えます（以前の GGS の機能は、ここに統合されました）。
 - 原核生物の自動アノテーションパイプライン [DFAST](https://dfast.ddbj.nig.ac.jp/) の結果を取り込んで登録できます。
 - 少数の配列を登録する[Web 版塩基配列登録システム (NSSS)](/ddbj/web-submission.html) にも、ここから進めます。
 
-{% include nuc-portal-entry.html lang="ja" heading="塩基配列 Submission Portal を開く" short=true %}
+{% include nuc-portal-entry.html lang="ja" heading="塩基配列Submissionページを開く" short=true %}
 
 ## 登録方法を選択する  {#choose}
 
-塩基配列 Submission Portal のホームで、お手元のデータに合わせて登録方法を選択します。
+塩基配列Submissionページのトップで、お手元のデータに合わせて登録方法を選択します。
 
-| お手元のデータ | ホームで選択するもの | 内容 |
+| お手元のデータ | トップで選択するもの | 内容 |
 |---|---|---|
 | 配列ファイル（FASTA）のみ | 「新規に塩基配列の登録を始める」で、登録する配列の種類を選択 | 種類に合ったツールが表示されます。FASTA ファイルをアップロードし、必要事項を入力すると、登録ファイルが作成されます |
 | 登録ファイル（.ann と配列ファイル） | [「登録ファイルをアップロード / Mass Submission System (MSS)」]({{ site.nuc_portal_url }}#mss) | ブラウザからアップロードするか、SFTP サーバーに転送したファイルを「SFTP から取り込む」で取り込みます |
@@ -62,10 +62,10 @@ related_pages:
 
 NSSS で登録する場合は、流れが異なります。[Web 版塩基配列登録システム (NSSS)](/ddbj/web-submission.html) のページをご覧ください。
 
-1. 塩基配列 Submission Portal で、目的にあったツールを選び登録ファイルを作成またはあらかじめ作成した登録ファイルをアップロードします。
+1. 塩基配列Submissionページで、目的にあったツールを選び登録ファイルを作成またはあらかじめ作成した登録ファイルをアップロードします。
 2. 画面の手順に沿って、コンタクトパーソンと公開予定日の確定、検証結果の確認、登録の申請内容の入力を行い、Submit します。
 3. 登録の受付番号（NSUB-ID）が発行され、受付のメールが届きます。
-4. 提出されたファイルを査定者がチェックします。修正を依頼された場合は、塩基配列 Submission Portal の Submission のページから修正したファイルを提出してください。
+4. 提出されたファイルを査定者がチェックします。修正を依頼された場合は、塩基配列Submissionページで、該当する Submission の画面から修正したファイルを提出してください。
 5. 問題がなければアクセッション番号が発行され、コンタクトパーソンに通知されます。
 6. 指定した公開予定日にデータが公開されます。
 
@@ -82,15 +82,15 @@ DDBJ の既存チェックツールである jParser による構文チェック
 
 - [https://github.com/ddbj/ddbj-validator](https://github.com/ddbj/ddbj-validator)
 
-登録ファイルは、塩基配列 Submission Portal にアップロードしたときに自動で検証されます。[DDBJ Validator のレポジトリ](https://github.com/ddbj/ddbj-validator)の手順にしたがって、アップロードの前に手元で確かめることもできます。
+登録ファイルは、塩基配列Submissionページにアップロードしたときに自動で検証されます。[DDBJ Validator のレポジトリ](https://github.com/ddbj/ddbj-validator)の手順にしたがって、アップロードの前に手元で確かめることもできます。
 
 ## 使い方の手引き  {#guide}
 
-画面の使い方と登録データの種類ごとの手引きは、塩基配列 Submission Portal の[はじめての方へ]({{ site.nuc_portal_url }}guide/start)をご覧ください。
+画面の使い方と登録データの種類ごとの手引きは、塩基配列Submissionページの[はじめての方へ]({{ site.nuc_portal_url }}guide/start)をご覧ください。
 
 ## お問い合わせ  {#contact}
 
 - 登録内容（査定・公開・アクセッション番号など）に関するお問い合わせ: mass @ ddbj.nig.ac.jp
-- 塩基配列 Submission Portal の使い方や不具合に関するお問い合わせ: dfast @ nig.ac.jp
+- 塩基配列Submissionページの使い方や不具合に関するお問い合わせ: dfast @ nig.ac.jp
 
 NSUB-ID または画面の URL・Job ID など問い合わせ対象を判別できる情報を添えてご連絡ください。

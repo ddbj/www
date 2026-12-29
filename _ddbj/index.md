@@ -6,7 +6,7 @@ category: ddbj
 current_tab: home
 panels:	
 # url は _config.yml の nuc_portal_url と同じ値（front matter は Liquid を通らないので直接書く）。公開のときに一緒に替える
-- title: 塩基配列 Submission Portal
+- title: 塩基配列Submission
   url: https://submit-staging.ddbj.nig.ac.jp/nuc/
   icon: ../assets/images/icon/submission-portal.png
 - title: キーワード検索	
