@@ -156,7 +156,7 @@ ddbj:
           url: /ddbj/submission.html
         - title: 塩基配列Submission
           url: /ddbj/submission-portal.html
-        - title: Web 版塩基配列登録システム
+        - title: NSSS (Web版塩基配列登録システム)
           url: /ddbj/web-submission.html
         - title: Mass Submission System
           url: /ddbj/mss.html

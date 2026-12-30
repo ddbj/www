@@ -34,7 +34,7 @@ related_pages:
 ## 概要  {#outline}
 
 Mass Submission System (MSS) は、比較的大規模な塩基配列データ (reads ではない) をファイル送付により登録するサービスです。
-<span class="red">以下の何れかに該当する場合</span>、[Web 版塩基配列登録システム](/ddbj/web-submission.html) (DDBJ Nucleotide Sequence Submission System, 略称 NSSS) では対応できません。
+<span class="red">以下の何れかに該当する場合</span>、[NSSS (Web版塩基配列登録システム)](/ddbj/web-submission.html) では対応できません。
 MSS 経由で登録をお願いします。
 件数の多寡、長さ以外の点もご確認ください。
 
@@ -72,7 +72,7 @@ BioProject/BioSample との連携のために [DBLINK](/ddbj/flat-file.html#DBLI
     - 他の標的遺伝子・クラスター領域を先行発表する場合
 </div>
 
-- 上記に該当しない場合、[Web 版塩基配列登録システム (NSSS: DDBJ Nucleotide Sequence Submission System](/ddbj/web-submission.html)) のご利用をお勧めしております。
+- 上記に該当しない場合、[NSSS (Web版塩基配列登録システム)](/ddbj/web-submission.html) のご利用をお勧めしております。
 - シークエンサからの出力配列 (reads) を登録する場合は [DRA: DDBJ Sequence Read Archive](/dra/index.html) をご参照ください。
 
 ## MSS 登録の流れ  {#flow}

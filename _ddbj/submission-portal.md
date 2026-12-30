@@ -10,7 +10,7 @@ related_pages:
     url: /ddbj/submission.html
   - title: MSS - Mass Submission System
     url: /ddbj/mss.html
-  - title: Web 版塩基配列登録システム
+  - title: NSSS (Web版塩基配列登録システム)
     url: /ddbj/web-submission.html
   - title: 登録ファイル形式
     url: /ddbj/file-format.html
@@ -25,7 +25,7 @@ DDBJ への塩基配列データの登録は、[塩基配列Submissionページ]
 - 作成済みの登録ファイル（アノテーションファイル（.ann）と FASTA 形式の配列ファイル）をアップロードして登録できます。これまでの [Mass Submission System (MSS)](/ddbj/mss.html) の申し込みフォーム（旧 MSS フォーム）に代わるものです。
 - アノテーションなしの真核・原核生物ゲノムなど一部の登録区分では、登録ファイルを作成しなくても、塩基配列ファイル（FASTA）をアップロードし、必要事項を画面で入力するだけで登録手続きが行えます（以前の GGS の機能は、ここに統合されました）。
 - 原核生物の自動アノテーションパイプライン [DFAST](https://dfast.ddbj.nig.ac.jp/) の結果を取り込んで登録できます。
-- 少数の配列を登録する[Web 版塩基配列登録システム (NSSS)](/ddbj/web-submission.html) にも、ここから進めます。
+- 少数の配列を登録する[NSSS (Web版塩基配列登録システム)](/ddbj/web-submission.html) にも、ここから進めます。
 
 {% include nuc-portal-entry.html lang="ja" heading="塩基配列Submissionページを開く" short=true %}
 
@@ -49,7 +49,7 @@ DDBJ への塩基配列データの登録は、[塩基配列Submissionページ]
 - 転写産物のアセンブリ配列（TSA）
 - マーカー遺伝子（16S rRNA, ITS, COI, rbcL など）
 - ヒト個体・ヒト由来配列
-- その他の遺伝子（少数の配列）: [Web 版塩基配列登録システム (NSSS)](/ddbj/web-submission.html) に進みます
+- その他の遺伝子（少数の配列）: [NSSS (Web版塩基配列登録システム)](/ddbj/web-submission.html) に進みます
 
 アップロードできるファイルの大きさは、ブラウザからは合計 1 Gbyte まで、SFTP からの取り込みでは塩基配列ファイルが合計 20 Gbyte までです。詳しくは MSS の[登録ファイル送付方法](/ddbj/mss.html#sendfiles)をご覧ください。
 
@@ -61,7 +61,7 @@ DDBJ への塩基配列データの登録は、[塩基配列Submissionページ]
 
 ## 登録の流れ  {#flow}
 
-NSSS で登録する場合は、流れが異なります。[Web 版塩基配列登録システム (NSSS)](/ddbj/web-submission.html) のページをご覧ください。
+NSSS で登録する場合は、流れが異なります。[NSSS (Web版塩基配列登録システム)](/ddbj/web-submission.html) のページをご覧ください。
 
 1. 塩基配列Submissionページで、目的にあったツールを選び登録ファイルを作成またはあらかじめ作成した登録ファイルをアップロードします。
 2. 画面の手順に沿って、コンタクトパーソンと公開予定日の確定、検証結果の確認、登録の申請内容の入力を行い、Submit します。

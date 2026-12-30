@@ -10,7 +10,7 @@ related_pages:
     url: /ddbj/submission-e.html
   - title: MSS - Mass Submission System
     url: /ddbj/mss-e.html
-  - title: Nucleotide Sequence Submission System (NSSS)
+  - title: NSSS (DDBJ Nucleotide Sequence Submission System)
     url: /ddbj/web-submission-e.html
   - title: Submission File Format
     url: /ddbj/file-format-e.html
@@ -25,7 +25,7 @@ Nucleotide sequence data are submitted to DDBJ on the [nucleotide submission pag
 - You can submit by uploading the submission files you have prepared (an annotation file (.ann) and a sequence file in FASTA format). It replaces the application form of the [Mass Submission System (MSS)](/ddbj/mss-e.html) (the previous MSS form).
 - For some submission categories, such as eukaryotic and prokaryotic genomes without annotation, you can complete the submission without preparing submission files, just by uploading sequence files (FASTA) and entering the required information on the screens (the former GGS has been integrated here).
 - You can import and submit the results of [DFAST](https://dfast.ddbj.nig.ac.jp/), the automatic annotation pipeline for prokaryotes.
-- You can also proceed from here to the [Nucleotide Sequence Submission System (NSSS)](/ddbj/web-submission-e.html), which is for a small number of sequences.
+- You can also proceed from here to [NSSS (DDBJ Nucleotide Sequence Submission System)](/ddbj/web-submission-e.html), which is for a small number of sequences.
 
 {% include nuc-portal-entry.html lang="en" heading="Open the nucleotide submission page" short=true %}
 
@@ -39,7 +39,7 @@ At the top of the nucleotide submission page, choose how to submit according to 
 | Submission files (.ann and a sequence file) | ["Upload submission files / Mass Submission System (MSS)"]({{ site.nuc_portal_url }}#mss) | Upload them from the browser, or transfer them to the SFTP server and import them with "Import from SFTP" |
 | DFAST results | "Import DFAST job results" | Specify the DFAST job IDs to import |
 
-If none of the above applies and you submit a small number of sequences with NSSS, see [Nucleotide Sequence Submission System (NSSS)](/ddbj/web-submission-e.html).
+If none of the above applies and you submit a small number of sequences with NSSS, see [NSSS (DDBJ Nucleotide Sequence Submission System)](/ddbj/web-submission-e.html).
 
 The kinds of sequences you can choose under "Start a new nucleotide submission" are:
 
@@ -49,7 +49,7 @@ The kinds of sequences you can choose under "Start a new nucleotide submission" 
 - Transcriptome assembly (TSA)
 - Marker gene (e.g. 16S rRNA, ITS, COI, rbcL)
 - Human individuals and human-derived sequences
-- Other genes (a few sequences): you proceed to the [Nucleotide Sequence Submission System (NSSS)](/ddbj/web-submission-e.html)
+- Other genes (a few sequences): you proceed to [NSSS (DDBJ Nucleotide Sequence Submission System)](/ddbj/web-submission-e.html)
 
 Uploading from the browser is limited to 1 Gbyte in total. Importing from SFTP accepts up to 20 Gbyte of sequence files in total. See [How to upload the submission files](/ddbj/mss-e.html#sendfiles) of MSS for details.
 
@@ -61,7 +61,7 @@ Uploading from the browser is limited to 1 Gbyte in total. Importing from SFTP a
 
 ## Submission flow  {#flow}
 
-The flow is different when you submit with NSSS. See the page of the [Nucleotide Sequence Submission System (NSSS)](/ddbj/web-submission-e.html).
+The flow is different when you submit with NSSS. See the page of [NSSS (DDBJ Nucleotide Sequence Submission System)](/ddbj/web-submission-e.html).
 
 1. On the nucleotide submission page, choose the tool that suits your purpose and create the submission files, or upload the submission files you have prepared beforehand.
 2. Follow the steps on the screen: confirm the contact person and the hold date, check the validation results, enter the application details, and Submit.

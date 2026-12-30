@@ -1,6 +1,6 @@
 ---
 layout: tabbed_indexed_content
-title: DDBJ Nucleotide Sequence Submission System (NSSS)
+title: NSSS (DDBJ Nucleotide Sequence Submission System)
 service_name: DDBJ Annotated/Assembled Sequences
 category: ddbj
 current_tab: submission
@@ -33,9 +33,9 @@ Before submission, read ["Submission of research data from human subjects"](/pol
 
 </div>
 
-## DDBJ Nucleotide Sequence Submission System {#NSSS}
+## NSSS (DDBJ Nucleotide Sequence Submission System) {#NSSS}
 
-DDBJ Nucleotide Sequence Submission System, NSSS for short, is a web-based submission tool for the assembled nucleotide sequences with appropriate annotation.
+NSSS (DDBJ Nucleotide Sequence Submission System) is a web-based submission tool for the assembled nucleotide sequences with appropriate annotation.
 The entry point to NSSS has been integrated into the nucleotide submission page. Please start from the [nucleotide submission page]({{ site.nuc_portal_url }}?kind=other_small).
 
 Some phylogenetic marker genes (16S rRNA, ITS, COI, rbcL and so on) can also be submitted with MARKit, a submission support tool on the [nucleotide submission page]({{ site.nuc_portal_url }}?kind=marker_gene).

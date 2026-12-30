@@ -205,8 +205,8 @@ See [Nucleotide Sequences](/ddbj/sequence-e.html ) in detail.
 #### (A) Submission support tools of the nucleotide submission page
 Genome sequences without annotation and some phylogenetic markers (COI, CYTB, 16S rRNA, ITS, etc.) can be submitted just by uploading files in FASTA format and entering the required information. You can also use [DFAST](https://dfast.ddbj.nig.ac.jp/), the automatic annotation pipeline for prokaryotes.
 
-#### (B) Nucleotide Sequence Submission System (NSSS) 
-For a small number of sequences, DDBJ generally recommends you to use [Nucleotide Sequence Submission System](/ddbj/web-submission-e.html). Select "Other genes (a few sequences)" on the nucleotide submission page to proceed to NSSS.
+#### (B) NSSS (DDBJ Nucleotide Sequence Submission System) 
+For a small number of sequences, DDBJ generally recommends you to use [NSSS](/ddbj/web-submission-e.html). Select "Other genes (a few sequences)" on the nucleotide submission page to proceed to NSSS.
 
 #### (C) Mass Submission System (MSS)    
 

@@ -1,12 +1,12 @@
 ---
 layout: tabbed_indexed_content
-title: Web版塩基配列登録システム (NSSS)
+title: NSSS (Web版塩基配列登録システム)
 service_name: DDBJ Annotated/Assembled Sequences
 category: ddbj
 current_tab: submission
 lang: ja
 related_pages:
-  - title: DDBJ 塩基配列登録システム HELP
+  - title: NSSS ヘルプページ
     url: /ddbj/web-submission-help.html
   - title: 塩基配列の登録
     url: /ddbj/submission.html
@@ -34,9 +34,9 @@ related_pages:
 
 </div>
 
-## Web 版塩基配列登録システム  {#Web_版塩基配列登録システム}
+## NSSS (Web版塩基配列登録システム)  {#Web_版塩基配列登録システム}
 
-Web 版塩基配列登録システム (DDBJ Nucleotide Sequence Submission System, 略称 NSSS) は、アノテーションをつけた塩基配列を Web 経由で登録できるシステムです。
+NSSS (Web版塩基配列登録システム、DDBJ Nucleotide Sequence Submission System) は、アノテーションをつけた塩基配列を Web 経由で登録できるシステムです。
 NSSS の入り口は塩基配列Submissionページに統合されました。利用開始は[塩基配列Submissionページ]({{ site.nuc_portal_url }}?kind=other_small)から行ってください。
 
 一部の系統マーカー遺伝子（16S rRNA, ITS, COI, rbcL など）は、[塩基配列Submissionページ]({{ site.nuc_portal_url }}?kind=marker_gene)の登録支援ツールMARKitでも登録できます。
@@ -91,7 +91,7 @@ BioProject/BioSample との連携のために [DBLINK](/ddbj/flat-file.html#DBLI
 ## 登録を開始する前に
 
   - はじめに、「[塩基配列の登録の前に](/ddbj/submission.html)」および「[登録前に必要な処理](/ddbj/sequence.html#process)」をご覧ください。
-  - 本ツールは、以前は少件数の[TPA データ](/ddbj/tpa.html) の登録に対応していましたが、現在は登録できません。[MSS](/ddbj/mss.html) をご利用ください。    
+  - NSSS は、以前は少件数の[TPA データ](/ddbj/tpa.html) の登録に対応していましたが、現在は登録できません。[MSS](/ddbj/mss.html) をご利用ください。    
     参照: [2025年1月以降、TPA-Exp および TPA-Inf の data type の新規登録を休止](/news/ja/2024-09-05.html )
   - 登録する配列からはベクターやアダプター等由来の配列を除いてください。[VecScreen](http://ddbj.nig.ac.jp/vecscreen/)で確認できます。
 
@@ -105,7 +105,7 @@ BioProject/BioSample との連携のために [DBLINK](/ddbj/flat-file.html#DBLI
 
 ## 登録データの更新・お問い合わせ
 
-  - Web版塩基配列登録システム では新規に登録するデータのみを受け付けております。修正用のデータを送らないでください。 
+  - NSSS では新規に登録するデータのみを受け付けております。修正用のデータを送らないでください。 
   - アクセッション番号を取得済のデータの修正については [DDBJ 更新依頼フォーム](https://forms.gle/mcQaJshvAKRdggz16)よりご連絡ください。
   - 入力途中でのトラブルは、"Submission ID" とともに、[お問い合わせフォーム](https://forms.gle/zV4cYCnRCefd4FSz9)よりご連絡ください。
 
