@@ -141,7 +141,7 @@ derived_from: SAMD00000002,SAMD00000003,SAMD00000010-SAMD00000015　　
 
 MAG は [ENV division](/ddbj/env.html) のゲノムエントリとして登録します。
 [MSS](/ddbj/mss.html) が登録受付窓口になります。
-source と assembly_gap 以外の biological feature を記載しない場合は、FASTA 形式の配列ファイルから、[塩基配列Submissionページ]({{ site.nuc_portal_url }})の Single Genome Submission または Batch Genome Submission で登録ファイルを作成できます。
+source と assembly_gap 以外の biological feature を記載しない場合は、FASTA 形式の配列ファイルから、[Nucleotide Submission のページ]({{ site.nuc_portal_url }})の Single Genome Submission または Batch Genome Submission で登録ファイルを作成できます。
 MAG 登録では [source feature](/ddbj/features.html#source) に以下の [Qualifier](/ddbj/qualifiers.html) が必須になります。
 
 MAG 特有のルールとして必須 

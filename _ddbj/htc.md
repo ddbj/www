@@ -19,7 +19,7 @@ related_pages:
 DDBJ において HTC division は 主として 完全長の cDNA (mRNA) を cloning する手法を用いて作製された cDNA library から得られたドラフト配列データです。  
 ゲノム配列の場合 ([HTG](/ddbj/htg.html)) と同様、finished level であれば、HTC ではなく、taxonomic lineage に基づく division に移行します。
 
-HTC 登録には、[Mass Submission System (MSS)](/ddbj/mss.html) をご利用ください。登録の申し込みは[塩基配列Submissionページ]({{ site.nuc_portal_url }})から行います。
+HTC 登録には、[Mass Submission System (MSS)](/ddbj/mss.html) をご利用ください。登録の申し込みは [Nucleotide Submission のページ]({{ site.nuc_portal_url }})から行います。
 
 HTC/full length insert cDNA の登録における注意事項
 :     

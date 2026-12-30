@@ -20,18 +20,18 @@ related_pages:
 
 ## Overview  {#outline}
 
-Nucleotide sequence data are submitted to DDBJ on the [nucleotide submission page]({{ site.nuc_portal_url }}). New submissions start here.
+Nucleotide sequence data are submitted to DDBJ on the [Nucleotide Submission page]({{ site.nuc_portal_url }}). New submissions start here.
 
 - You can submit by uploading the submission files you have prepared (an annotation file (.ann) and a sequence file in FASTA format). It replaces the application form of the [Mass Submission System (MSS)](/ddbj/mss-e.html) (the previous MSS form).
 - For some submission categories, such as eukaryotic and prokaryotic genomes without annotation, you can complete the submission without preparing submission files, just by uploading sequence files (FASTA) and entering the required information on the screens (the former GGS has been integrated here).
 - You can import and submit the results of [DFAST](https://dfast.ddbj.nig.ac.jp/), the automatic annotation pipeline for prokaryotes.
 - You can also proceed from here to [NSSS (DDBJ Nucleotide Sequence Submission System)](/ddbj/web-submission-e.html), which is for a small number of sequences.
 
-{% include nuc-portal-entry.html lang="en" heading="Open the nucleotide submission page" short=true %}
+{% include nuc-portal-entry.html lang="en" heading="Open the Nucleotide Submission page" short=true %}
 
 ## Choose how to submit  {#choose}
 
-At the top of the nucleotide submission page, choose how to submit according to the data you have.
+At the top of the Nucleotide Submission page, choose how to submit according to the data you have.
 
 | Data you have | What to choose at the top of the page | What happens |
 |---|---|---|
@@ -63,10 +63,10 @@ Uploading from the browser is limited to 1 Gbyte in total. Importing from SFTP a
 
 The flow is different when you submit with NSSS. See the page of [NSSS (DDBJ Nucleotide Sequence Submission System)](/ddbj/web-submission-e.html).
 
-1. On the nucleotide submission page, choose the tool that suits your purpose and create the submission files, or upload the submission files you have prepared beforehand.
+1. On the Nucleotide Submission page, choose the tool that suits your purpose and create the submission files, or upload the submission files you have prepared beforehand.
 2. Follow the steps on the screen: confirm the contact person and the hold date, check the validation results, enter the application details, and Submit.
 3. An NSUB-ID (the submission receipt number) is issued, and you receive an acknowledgement email.
-4. Annotators check the submitted files. If you are asked to correct them, submit the corrected files from the screen of that Submission on the nucleotide submission page.
+4. Annotators check the submitted files. If you are asked to correct them, submit the corrected files from the screen of that Submission on the Nucleotide Submission page.
 5. If there are no problems, accession numbers are issued and sent to the contact person.
 6. The data are released on the hold date you specified.
 
@@ -83,15 +83,15 @@ In addition to the syntax check of jParser and the CDS amino acid translation of
 
 - [https://github.com/ddbj/ddbj-validator](https://github.com/ddbj/ddbj-validator)
 
-The submission files are validated automatically when you upload them on the nucleotide submission page. You can also check the files on your computer before uploading, by following the instructions in the [DDBJ Validator repository](https://github.com/ddbj/ddbj-validator).
+The submission files are validated automatically when you upload them on the Nucleotide Submission page. You can also check the files on your computer before uploading, by following the instructions in the [DDBJ Validator repository](https://github.com/ddbj/ddbj-validator).
 
 ## Guides  {#guide}
 
-For how to use the screens and guides for each kind of data, see [Getting started]({{ site.nuc_portal_url }}guide/start) on the nucleotide submission page.
+For how to use the screens and guides for each kind of data, see [Getting started]({{ site.nuc_portal_url }}guide/start) on the Nucleotide Submission page.
 
 ## Contact  {#contact}
 
 - Questions about the submitted data (review, release, accession numbers, etc.): mass @ ddbj.nig.ac.jp
-- Questions about using the nucleotide submission page, and error reports: dfast @ nig.ac.jp
+- Questions about using the Nucleotide Submission page, and error reports: dfast @ nig.ac.jp
 
 Please include information that identifies what you are asking about, such as the NSUB-ID, the URL of the page, or the Job ID.

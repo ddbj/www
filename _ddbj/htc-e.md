@@ -19,7 +19,7 @@ related_pages:
 The HTC division of DDBJ contains draft sequence data derived from cDNA libraries created using full length insert cDNA (mRNA) cloning methods.  
 Like genome data ([HTG](/ddbj/htg-e.html)), when sequences are considered to be finished level, the data will be moved from HTC to corresponding taxonomic division.
 
-You can submit HTC data to DDBJ through [Mass Submission System (MSS)](/ddbj/mss-e.html). Please visit the [nucleotide submission page]({{ site.nuc_portal_url }}) to make an application.
+You can submit HTC data to DDBJ through [Mass Submission System (MSS)](/ddbj/mss-e.html). Please visit the [Nucleotide Submission page]({{ site.nuc_portal_url }}) to make an application.
 
  Notes on HTC/full length insert cDNA submission
 : 

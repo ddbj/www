@@ -1,7 +1,7 @@
 top_news:
  ja:
     # 公開日に、下の 2 行の # を消し、path を公開日のファイル名に直す（英語も同じ）
-    # - title: 塩基配列Submissionページ公開のお知らせ
+    # - title: Nucleotide Submission 公開のお知らせ
     #   path: 2027-01-01-nuc
     - title: ミラーリングしているNCBI・EBI由来SRAデータの提供形式をSRA Normalized（Full）からSRA Liteへ変更します
       path: 2026-11-16.html
@@ -16,7 +16,7 @@ top_news:
     - title: 微生物アノテーションパイプライン DFAST の改訂版 Web サービスのベータ版を公開しました
       path: 2026-12-22
  en:
-    # - title: Release of the nucleotide submission page
+    # - title: Release of Nucleotide Submission
     #   path: 2027-01-01-nuc-e
     - title: Change in the distribution format of mirrored NCBI- and EBI-derived SRA data from SRA Normalized (Full) to SRA Lite
       path: 2026-11-16-e.html

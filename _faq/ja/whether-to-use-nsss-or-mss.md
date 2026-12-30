@@ -14,7 +14,7 @@ lang: ja
 [Mass Submission System (MSS)](/ddbj/mss.html)では DDBJ の記述ルールに則った登録ファイルを登録者側で作成していただきます。    
 NSSS は全てのデータに対応している訳ではありませんので、MSS を利用した登録が必須な場合があります。    
 
-新規登録の入り口は、どちらも[塩基配列Submissionページ](/ddbj/submission.html#accept) です。登録する配列の種類を選択すると、利用する登録システムが案内されます。    
+新規登録の入り口は、どちらも [Nucleotide Submission のページ](/ddbj/submission.html#accept) です。登録する配列の種類を選択すると、利用する登録システムが案内されます。    
 
 [登録ナビゲーション](https://bsi.nig.ac.jp/submit) でご確認ください。    
 詳細は[塩基配列登録の流れ](/ddbj/submission.html#workflow )をご参照ください。    

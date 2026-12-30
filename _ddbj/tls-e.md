@@ -29,7 +29,7 @@ So, please consider if you have to submit TLS data to DDBJ or not.
 See [the list of publicized TLS
 data](https://ddbj.nig.ac.jp/public/ddbj_database/tls/TLS_ORGANISM_LIST.html).
 
-You can submit TLS data to DDBJ through [Mass Submission System (MSS)](/ddbj/mss-e.html). Please visit the [nucleotide submission page]({{ site.nuc_portal_url }}) to make an application.
+You can submit TLS data to DDBJ through [Mass Submission System (MSS)](/ddbj/mss-e.html). Please visit the [Nucleotide Submission page]({{ site.nuc_portal_url }}) to make an application.
 
 Notes on the TLS data submission
 : 

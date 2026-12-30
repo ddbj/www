@@ -21,7 +21,7 @@ lang: ja
       <td><a href="/ddbj/index.html">Annotated/Assembled Sequences (DDBJ)</a></td> 
       <td>フラットファイル GenBank 相当 (INSDC)</td>
       <td>
-      &bull; <a href="{{ site.nuc_portal_url }}">塩基配列Submissionページ</a>: NSSS・MSS の入り口（新規登録はこちらから）<br>
+      &bull; <a href="{{ site.nuc_portal_url }}">Nucleotide Submission のページ</a>: NSSS・MSS の入り口（新規登録はこちらから）<br>
       &bull; <a href="/ddbj/web-submission.html">NSSS</a>: ウェブフォームの塩基配列登録システム<br>
       &bull; <a href="/ddbj/mss.html">MSS</a>: NSSS が対応していない多件数、長大な配列データの登録システム<br>
       &bull; <a href="https://dfast.ddbj.nig.ac.jp/">DFAST</a>: 原核生物ゲノムの高速自動アノテーションパイプライン<br>

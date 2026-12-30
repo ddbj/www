@@ -29,7 +29,7 @@ The GSS division contains (but is not limited to) the following types of data:
   - exon trap, gene trap
   - transposon-tagged sequences
 
-You can submit GSS data to DDBJ through [Mass Submission System (MSS)](/ddbj/mss-e.html). Please visit the [nucleotide submission page]({{ site.nuc_portal_url }}) to make an application.
+You can submit GSS data to DDBJ through [Mass Submission System (MSS)](/ddbj/mss-e.html). Please visit the [Nucleotide Submission page]({{ site.nuc_portal_url }}) to make an application.
 
 Notes on the GSS submission
 : 

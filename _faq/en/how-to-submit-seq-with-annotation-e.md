@@ -10,11 +10,11 @@ date: 2014-06-16T16:05:27
 lang: en
 ---
 
-Start a new submission on the [nucleotide submission page](/ddbj/submission-e.html#accept). Select from following two ways.    
+Start a new submission on the [Nucleotide Submission page](/ddbj/submission-e.html#accept). Select from following two ways.    
 - [NSSS (DDBJ Nucleotide Sequence Submission System)](/ddbj/web-submission-e.html ): an interactive application to enter all of items via web form
 - [Mass Submission System](/ddbj/mss-e.html ) (MSS): to send submission files to DDBJ, directly
 
-Some phylogenetic marker genes (16S rRNA, ITS, COI, rbcL and so on) can also be submitted with MARKit, a submission support tool on the [nucleotide submission page]({{ site.nuc_portal_url }}?kind=marker_gene).
+Some phylogenetic marker genes (16S rRNA, ITS, COI, rbcL and so on) can also be submitted with MARKit, a submission support tool on the [Nucleotide Submission page]({{ site.nuc_portal_url }}?kind=marker_gene).
 
 In general, we recommend to use NSSS.    
 However, since NSSS can not accept all types of sequence data, it may be required to use MSS for your data submission.  

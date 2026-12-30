@@ -28,7 +28,7 @@ Nucleotide sequence must meet the following items as finished level genomic sequ
 
 ## How to submit to finished level genomic sequences and requirements
 
-* In order to submit finished level genomic sequences, use the [Mass Submission System (MSS)](/ddbj/mss-e.html). If you do not describe biological features other than source and assembly_gap, you can create the submission files from a FASTA file with Single Genome Submission on the [nucleotide submission page]({{ site.nuc_portal_url }}).
+* In order to submit finished level genomic sequences, use the [Mass Submission System (MSS)](/ddbj/mss-e.html). If you do not describe biological features other than source and assembly_gap, you can create the submission files from a FASTA file with Single Genome Submission on the [Nucleotide Submission page]({{ site.nuc_portal_url }}).
 * Registration of both[BioProject](https://www.ddbj.nig.ac.jp/bioproject/index-e.html) and [BioSample](https://www.ddbj.nig.ac.jp/biosample/index-e.html) are required for submission of finished level genomic sequences in advance. Description of a single accession number of BioProject and BioSample are needed on Finished level genomic sequences.
 * Raw read sequences can be registered at the[ DDBJ Sequence Read Archive (DRA)](https://www.ddbj.nig.ac.jp/dra/index-e.html). Accession number of run data that are used to construct the assembled genome sequences should be written on entries of Finished level genomic sequences.
 * If biological features such as CDS, tRNA, rRNA and so on are annotated to the sequences, application of a[ locus_tag prefix](https://www.ddbj.nig.ac.jp/ddbj/locus_tag-e.html) for each genomes is mandatory one the submission of[ BioSample Database](https://www.ddbj.nig.ac.jp/biosample/index-e.html).
