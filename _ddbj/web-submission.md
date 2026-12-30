@@ -39,6 +39,8 @@ related_pages:
 Web 版塩基配列登録システム (DDBJ Nucleotide Sequence Submission System, 略称 NSSS) は、アノテーションをつけた塩基配列を Web 経由で登録できるシステムです。
 NSSS の入り口は塩基配列Submissionページに統合されました。利用開始は[塩基配列Submissionページ]({{ site.nuc_portal_url }}?kind=other_small)から行ってください。
 
+一部の系統マーカー遺伝子（16S rRNA, ITS, COI, rbcL など）は、[塩基配列Submissionページ]({{ site.nuc_portal_url }}?kind=marker_gene)の登録支援ツールMARKitでも登録できます。
+
 ### <span class="red">NSSS ではなく</span> MSS で登録すべきデータ {#MSS}
 
 NSSS は、下記の配列データに対応できません。    

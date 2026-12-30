@@ -19,7 +19,7 @@ related_pages:
 EST is a division of DDB that contains sequence data and other information on "single-pass" cDNA 
 (i.e. mRNA or other RNA transcript) sequences, or "Expressed Sequence Tags", from a number of organisms.
 
-You can submit EST data to DDBJ through [Mass Submission System (MSS)](/ddbj/mss-e.html)
+You can submit EST data to DDBJ through [Mass Submission System (MSS)](/ddbj/mss-e.html). Please visit the [nucleotide submission page]({{ site.nuc_portal_url }}) to make an application.
 
 Notes on the EST submission
 : 

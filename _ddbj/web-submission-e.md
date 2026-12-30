@@ -38,6 +38,8 @@ Before submission, read ["Submission of research data from human subjects"](/pol
 DDBJ Nucleotide Sequence Submission System, NSSS for short, is a web-based submission tool for the assembled nucleotide sequences with appropriate annotation.
 The entry point to NSSS has been integrated into the nucleotide submission page. Please start from the [nucleotide submission page]({{ site.nuc_portal_url }}?kind=other_small).
 
+Some phylogenetic marker genes (16S rRNA, ITS, COI, rbcL and so on) can also be submitted with MARKit, a submission support tool on the [nucleotide submission page]({{ site.nuc_portal_url }}?kind=marker_gene).
+
 ### Sequence Data to be submitted via MSS, <span class="red">NOT NSSS</span> {#MSS}
 
 NSSS cannot accept either of the following sequence data.    

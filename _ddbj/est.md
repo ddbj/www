@@ -19,7 +19,7 @@ related_pages:
 DDBJ において EST division "Expressed Sequence Tags" は様々な生物に由来する
 "single-pass" cDNA 配列 (つまり mRNA, RNA 転写産物) と その付帯情報からなる配列データです。
 
-EST 登録には、[Mass Submission System (MSS)](/ddbj/mss.html) をご利用ください。
+EST 登録には、[Mass Submission System (MSS)](/ddbj/mss.html) をご利用ください。登録の申し込みは[塩基配列Submissionページ]({{ site.nuc_portal_url }})から行います。
 
 EST 登録における注意事項
 :     

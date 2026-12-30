@@ -21,7 +21,7 @@ HTG division は finished レベルに達していないゲノム配列を利用
 DDBJ において HTG division には finished レベルに達していないゲノム配列データが含まれています。 
 配列が finished level に更新された後には、HTG ではなく、taxonomic lineage に基づく division に移行します。
 
-HTG 登録には、[Mass Submission System (MSS)](/ddbj/mss.html) をご利用ください。
+HTG 登録には、[Mass Submission System (MSS)](/ddbj/mss.html) をご利用ください。登録の申し込みは[塩基配列Submissionページ]({{ site.nuc_portal_url }})から行います。
 
 HTG の登録における注意事項
 :     

@@ -25,7 +25,7 @@ See also [steps of transcriptome project, categories of sequence data and their 
 
 [The list of publicized TSA data.](https://ddbj.nig.ac.jp/public/ddbj_database/tsa/TSA_ORGANISM_LIST.html)
 
-You can submit TSA data to DDBJ through [Mass Submission System (MSS)](/ddbj/mss-e.html).
+You can submit TSA data to DDBJ through [Mass Submission System (MSS)](/ddbj/mss-e.html). Please visit the [nucleotide submission page]({{ site.nuc_portal_url }}) to make an application.
 
 Notes on the TSA submission
 :   

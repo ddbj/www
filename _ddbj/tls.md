@@ -26,7 +26,7 @@ NGS を利用した marker 配列の網羅的解析に関しましては、reads
 
 [公開されているTLSデータ](https://ddbj.nig.ac.jp/public/ddbj_database/tls/TLS_ORGANISM_LIST.html)
 
-TLS 登録には、[Mass Submission System (MSS)](/ddbj/mss.html) をご利用ください。
+TLS 登録には、[Mass Submission System (MSS)](/ddbj/mss.html) をご利用ください。登録の申し込みは[塩基配列Submissionページ]({{ site.nuc_portal_url }})から行います。
 
 TLS 登録における注意事項
 :     

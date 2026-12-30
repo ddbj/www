@@ -1,7 +1,8 @@
 top_news:
  ja:
-    - title: 登録を支援するナビゲーション、GGS と validator のご案内
-      path: 2026-10-23.html
+    # 公開日に、下の 2 行の # を消し、path を公開日のファイル名に直す（英語も同じ）
+    # - title: 塩基配列Submissionページ公開のお知らせ
+    #   path: 2027-01-01-nuc
     - title: ミラーリングしているNCBI・EBI由来SRAデータの提供形式をSRA Normalized（Full）からSRA Liteへ変更します
       path: 2026-11-16.html
     - title: ヒトデータの登録に必要なDBCLSへのデータ提供申請の手続きに2か月以上かかっています
@@ -15,8 +16,8 @@ top_news:
     - title: 微生物アノテーションパイプライン DFAST の改訂版 Web サービスのベータ版を公開しました
       path: 2026-12-22
  en:
-    - title: Submission support services, Navigation, GGS and Validator
-      path: 2026-10-23-e.html
+    # - title: Release of the nucleotide submission page
+    #   path: 2027-01-01-nuc-e
     - title: Change in the distribution format of mirrored NCBI- and EBI-derived SRA data from SRA Normalized (Full) to SRA Lite
       path: 2026-11-16-e.html
     - title: DBCLS data submission applications required for human data submission are taking more than two months
