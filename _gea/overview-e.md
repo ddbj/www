@@ -12,7 +12,7 @@ lang: en
 : For submitting data from human subjects (human data) to the databases of DDBJ center, it is submitter's responsibility to ensure that the dignity and right of human subject are protected in accordance with all applicable laws, ordinances, guidelines and policies of submitter's institution. In principle, make sure to remove any direct personal identifiers of human subjects from your data to be submitted. Before submitting human data, read the "[Submission of research data from human subjects](/policies-e.html#submission-of-human-data)"
 </div>
 
-GEA accepts all functional genomics data generated from microarray or next-generation sequencing (NGS) platforms. Regarding how to submit data, please refer to [Submission navigation](/submission-navigation-e.html).
+GEA accepts all functional genomics data generated from microarray or next-generation sequencing (NGS) platforms. Regarding how to submit data, please refer to [Submission navigation](https://bsi.nig.ac.jp/submit).
 
 <table class="gea">
    <thead>

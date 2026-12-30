@@ -40,7 +40,7 @@ Before submission, read "[Submission of research data from human subjects](/poli
 
 Mass Submission System (MSS) is the service to accept relatively large scale nucleotide sequence data (not reads) through sending text files.
 The nucleotide sequence data belonging to <span class="red">either of the following cases</span> should be submitted via MSS,
-because they are not acceptable via the [NSSS: DDBJ Nucleotide Sequence Submission System](/ddbj/web-submission-e.html).
+because they are not acceptable via the [NSSS (DDBJ Nucleotide Sequence Submission System)](/ddbj/web-submission-e.html).
 Please note the points other than number or length of your data.
 
 #### a) Either of the following categories or amounts of sequence data
@@ -79,7 +79,7 @@ the following cases are included, but not limited to them.
     - Advanced paper submission of any other targeted gene(s)/cluster region(s)
 </div>
 
-- Basically, if none of the above applies to your data, DDBJ recommends using the [NSSS: DDBJ Nucleotide Sequence Submission System](/ddbj/web-submission-e.html).
+- Basically, if none of the above applies to your data, DDBJ recommends using the [NSSS (DDBJ Nucleotide Sequence Submission System)](/ddbj/web-submission-e.html).
 - If you are to submit reads from sequencers, see [DRA, DDBJ Sequence Read Archive](/dra/index-e.html).
 
 ## Registration process in MSS  {#flow}
