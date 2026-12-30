@@ -28,7 +28,8 @@ related_pages:
 
 [公開されているTSAデータ](https://ddbj.nig.ac.jp/public/ddbj_database/tsa/TSA_ORGANISM_LIST.html)
 
-TSA 登録には、[Mass Submission System (MSS)](/ddbj/mss.html) をご利用ください。
+TSA 登録には、[Mass Submission System (MSS)](/ddbj/mss.html) をご利用ください。  
+FASTA 形式の配列ファイルがあれば、[塩基配列Submissionページ]({{ site.nuc_portal_url }}?kind=transcriptome_assembly)の TSA Submission で登録ファイルを作成できます。
 
 TSA 登録における注意事項
 :     

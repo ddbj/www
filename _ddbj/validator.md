@@ -15,8 +15,6 @@ related_pages:
     url: /ddbj/parser.html
   - title: transChecker ユーザーマニュアル
     url: /ddbj/transchecker.html
-  - title: MSS 利用申し込み
-    url: /ddbj/mss-form.html
 ---
 
 ここでは DDBJ に登録される配列データをチェックするためのツールから出力されるエラーメッセージについて概説しています。  

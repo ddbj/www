@@ -16,8 +16,6 @@ related_pages:
     url: /ddbj/parser-e.html
   - title: transChecker User’s Manual
     url: /ddbj/transchecker-e.html
-  - title: Application form for MSS
-    url: /ddbj/mss-form-e.html
 ---
 
 In this site, error messages outputted from checking tools for nucleotide sequence data submission are briefly explained.  

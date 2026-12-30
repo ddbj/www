@@ -28,6 +28,8 @@ related_pages:
 * [メタゲノムアセンブリ、MAG](/ddbj/metagenome-assembly.html ) 
 * [Single amplified genome SAG](/ddbj/single-amplified-genome.html ) 
 
+WGS と Finished level genomic sequences は、source と assembly_gap 以外の biological feature を記載しない場合、FASTA 形式の配列ファイルから、[塩基配列Submissionページ]({{ site.nuc_portal_url }})のツールで登録ファイルを作成できます。
+
 <img src="/assets/images/ddbj/genome.png" alt="" title="" class="">
 
 [DRA] Raw outputs 次世代シークエンサの出力  

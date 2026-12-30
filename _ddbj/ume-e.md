@@ -16,8 +16,6 @@ related_pages:
     url: /ddbj/transchecker-e.html
   - title: Validator error message
     url: /ddbj/validator-e.html
-  - title: Application form for MSS
-    url: /ddbj/mss-form-e.html
 ---
 
 UME (Utilities for MSS file Error check) is a stand-alone GUI tool to check syntax and format of [Sequence file](/ddbj/file-format-e.html#sequence) and [Annotation file](/ddbj/file-format-e.html#annotation) required for using Mass Submission System of DDBJ and to check amino acid translation of [CDS feature](/ddbj/cds-e.html) based on the description of each file. UME includes both Parser and transChecker.

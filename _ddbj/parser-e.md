@@ -16,8 +16,6 @@ related_pages:
     url: /ddbj/transchecker-e.html
   - title: Validator error message
     url: /ddbj/validator-e.html
-  - title: Application form for MSS
-    url: /ddbj/mss-form-e.html
 ---
 
 Parser is a CUI tool developed by DDBJ for checking the format and the syntax of the [annotation](/ddbj/file-format-e.html#annotation) and [nucleotide sequence](/ddbj/file-format-e.html#sequence) files.

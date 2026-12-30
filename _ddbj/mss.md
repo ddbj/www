@@ -18,8 +18,6 @@ related_pages:
     url: /ddbj/transchecker.html
   - title: validator エラーメッセージ
     url: /ddbj/validator.html
-  - title: MSS 利用申し込み
-    url: /ddbj/mss-form.html
 ---
 
 <div class="attention" markdown="1">
@@ -31,7 +29,7 @@ related_pages:
 ヒトを対象とした研究データを登録する場合は[「ヒトを対象とした研究データの登録について」](/policies.html#submission-of-human-data)をご覧ください。
 </div>
 
-{% include nuc-portal-entry.html lang="ja" query="#mss" body="新規登録を行う場合には、塩基配列Submissionページに移動し、作成した登録ファイルをアップロードしてください。一部の登録区分では、自分で登録ファイルを作成しなくても、塩基配列ファイルをアップロードし必要事項をウェブフォームに入力するだけで登録手続きが行えます。" %}
+{% include nuc-portal-entry.html lang="ja" body="新規登録を行う場合には、塩基配列Submissionページに移動し、作成した登録ファイルをアップロードしてください。一部の登録区分では、自分で登録ファイルを作成しなくても、塩基配列ファイルをアップロードし必要事項をウェブフォームに入力するだけで登録手続きが行えます。" %}
 
 ## 概要  {#outline}
 
@@ -251,7 +249,8 @@ c. 単一真核生物個体の chromosome ドラフトゲノムとアセンブ�
 |---|
 | Draft genome w/ annotation | M | M | M | M | OPT | WGS |
 | Draft genome w/o annotation | M | M | NR | NR | OPT | WGS |
-| Finished level genome sequence, non-WGS | M | M | M | M | OPT | GNM |
+| Finished level genome sequence, non-WGS<br>(incl. plasmids / organelles) w/ annotation | M | M | M | M | OPT | GNM |
+| Finished level genome sequence, non-WGS<br>(incl. plasmids / organelles) w/o annotation | M | M | NR | NR | OPT | GNM |
 | Metagenome-Assembled Genome w/ annotation | M | M | M | M | M | MAG |
 | Metagenome-Assembled Genome w/o annotation | M | M | NR | NR | M | MAG |
 | Single Amplified Genome w/ annotation | M | M | M | M | OPT | SAG |
@@ -263,10 +262,11 @@ c. 単一真核生物個体の chromosome ドラフトゲノムとアセンブ�
 | Virus/Phage genome | NR | NR | OPT | NR | OPT | MISC |
 | Plasmid genome only | NR | NR | OPT | NR | OPT | MISC |
 | Organelle genome only | NR | NR | OPT | NR | OPT | MISC |
-| Finished Level Genome + Plasmid | M | M | M | M | OPT | GNM, MISC for each submission |
-| Finished Level Genome + Organelle | M | M | M | M | OPT | GNM, MISC for each submission |
 
 M, Mandatory; NR, Not required; OPT, Optional
+
+染色体の配列とプラスミドやオルガネラの配列は、一つの登録ファイルにまとめて登録できます。その場合は GNM を選択してください。  
+プラスミドまたはオルガネラの配列のみを登録する場合は、一般のデータ（MISC）として登録します。KEYWORD などの記載は不要です。
 
 - Transcriptome
 
@@ -291,7 +291,7 @@ M, Mandatory; NR, Not required; OPT, Optional
 [DFAST](https://dfast.ddbj.nig.ac.jp/) は、原核生物ゲノムの高速自動アノテーションパイプラインで、DDBJ に直接登録可能なアノテーションファイルを取得できます。Annotated/Assembled Sequences database へ原核生物ゲノムを登録する際には、[DFAST](https://dfast.ddbj.nig.ac.jp/) の利用を強く推奨しています。
 
 ### 原核生物ゲノムの登録の手順  {#mssdfast-2}
-1. [DFAST](https://dfast.ddbj.nig.ac.jp/) で解析した原核生物ゲノムを Annotated/Assembled Sequences database に登録するには、事前に[BioProject](https://www.ddbj.nig.ac.jp/bioproject/index.html)、[BioSample](https://www.ddbj.nig.ac.jp/biosample/index.html)、[locus_tag preifx](https://www.ddbj.nig.ac.jp/ddbj/locus_tag.html)（Biogical featureを記載する場合）の登録が必要です。
+1. [DFAST](https://dfast.ddbj.nig.ac.jp/) で解析した原核生物ゲノムを Annotated/Assembled Sequences database に登録するには、事前に[BioProject](https://www.ddbj.nig.ac.jp/bioproject/index.html)、[BioSample](https://www.ddbj.nig.ac.jp/biosample/index.html)、[locus_tag prefix](https://www.ddbj.nig.ac.jp/ddbj/locus_tag.html)（Biological feature を記載する場合）の登録が必要です。
 1. [DDBJ アカウント](/ddbj-account.html)で [DFAST](https://dfast.ddbj.nig.ac.jp/) にログインすると 、[解析（job）の履歴管理](https://dfast.ddbj.nig.ac.jp/help_login)ができます。アカウントを持っていない場合には[アカウントの作成方法](/account.html#account-for-bioproject-biosample-submissions)をご一読下さい。
 
 ### DFAST のデータを Submit するには  {#mssdfast-3}

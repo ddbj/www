@@ -43,11 +43,12 @@ If none of the above applies and you submit a small number of sequences with NSS
 
 The kinds of sequences you can choose under "Start a new nucleotide submission" are:
 
-- Prokaryotic (bacterial / archaeal) genome
-- Eukaryotic genome without annotation
-- Some viral genomes, such as SARS-CoV-2
+- Prokaryotic (bacterial / archaeal) genome or plasmid sequences
+- Eukaryotic genome or organelle (chloroplast, mitochondrion, etc.) sequences
+- Viral or phage genome
 - Transcriptome assembly (TSA)
-- Marker gene (e.g. COI, 16S rRNA, ITS)
+- Marker gene (e.g. 16S rRNA, ITS, COI, rbcL)
+- Human individuals and human-derived sequences
 - Other genes (a few sequences): you proceed to the [Nucleotide Sequence Submission System (NSSS)](/ddbj/web-submission-e.html)
 
 Uploading from the browser is limited to 1 Gbyte in total. Importing from SFTP accepts up to 20 Gbyte of sequence files in total. See [How to upload the submission files](/ddbj/mss-e.html#sendfiles) of MSS for details.

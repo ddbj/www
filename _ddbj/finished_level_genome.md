@@ -29,7 +29,7 @@ Finished level genomic sequences として登録可能な配列データ
 
 ## データ登録の要点
 
-* Finished level genomic sequences の登録は [Mass Submission System (MSS)](https://www.ddbj.nig.ac.jp/ddbj/mss.html) から申し込んで下さい。
+* Finished level genomic sequences の登録は [Mass Submission System (MSS)](/ddbj/mss.html) からご登録ください。source と assembly_gap 以外の biological feature を記載しない場合は、FASTA 形式の配列ファイルから、[塩基配列Submissionページ]({{ site.nuc_portal_url }})の Single Genome Submission で登録ファイルを作成できます。
 * Finished level genomic sequences の登録に先立ち、[BioProject](https://www.ddbj.nig.ac.jp/bioproject/index.html) と [BioSample](https://www.ddbj.nig.ac.jp/biosample/index.html) への登録を完了し、それらアクセッション番号をFinished level genomic sequences エントリに記載をします。
 * Raw read sequences は、[DDBJ Sequence Read Archive (DRA)](https://www.ddbj.nig.ac.jp/dra/index.html)に登録可能です。アセンブリの構築に使用した run data のアクセッション番号は、 Finished level genomic sequences エントリに記載をします。
 * source以外のCDS、tRNA、rRNA等の biological feature を記載する場合には、[BioSample](https://www.ddbj.nig.ac.jp/biosample/index.html) の登録時に[locus_tag prefix](https://www.ddbj.nig.ac.jp/ddbj/locus_tag.html) を必ず取得して下さい。
