@@ -16,7 +16,7 @@ lang: ja
 
 新規登録の入り口は、どちらも[塩基配列Submissionページ](/ddbj/submission.html#accept) です。登録する配列の種類を選択すると、利用する登録システムが案内されます。    
 
-[登録ナビゲーション](/submission-navigation.html ) でご確認ください。    
+[登録ナビゲーション](https://bsi.nig.ac.jp/submit) でご確認ください。    
 詳細は[塩基配列登録の流れ](/ddbj/submission.html#workflow )をご参照ください。    
 双方の特徴をご理解いただき、登録システムをご選択ください。
 

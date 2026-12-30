@@ -28,7 +28,7 @@ lang: ja
 
 ## プロジェクトが必要な場合  {#project-registration}
 
-プロジェクトが必要かどうかは[登録ナビゲーション](/submission-navigation.html)で確認してください。
+プロジェクトが必要かどうかは[登録ナビゲーション](https://bsi.nig.ac.jp/submit)で確認してください。
 
 ## 新規登録 {#new-bioproject-submission}
 

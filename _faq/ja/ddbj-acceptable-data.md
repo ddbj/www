@@ -12,7 +12,7 @@ lang: ja
 
 登録を受け付けているデータの種類は [データベースと登録窓口](/submission.html) および [登録データ種別](/insdc/data-categories.html) にて、ご確認ください。     
 
-登録予定の塩基配列データをどのように登録すべきか不明な場合は、[登録ナビゲーション](/submission-navigation.html )をご利用ください。     
+登録予定の塩基配列データをどのように登録すべきか不明な場合は、[登録ナビゲーション](https://bsi.nig.ac.jp/submit)をご利用ください。     
 データ種別の関係性、詳細は下記などを ご参照下さい。
 
   - [Genome Project の各段階と登録データの種別](/ddbj/genome.html )
