@@ -16,8 +16,6 @@ related_pages:
     url: /ddbj/parser-e.html
   - title: Validator error message
     url: /ddbj/validator-e.html
-  - title: Application form for MSS
-    url: /ddbj/mss-form-e.html
 ---
 
 TransChecker is a CUI tool developed by DDBJ for checking translation into amino acid sequence from 

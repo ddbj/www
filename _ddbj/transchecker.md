@@ -16,8 +16,6 @@ related_pages:
     url: /ddbj/parser.html
   - title: validator エラーメッセージ
     url: /ddbj/validator.html
-  - title: MSS 利用申し込み
-    url: /ddbj/mss-form.html
 ---
 
 transChecker は Mass Submission System (MSS) を利用して DDBJ に登録する際に必要な[アノテーションファイル](/ddbj/file-format.html#annotation)と[塩基配列ファイル](/ddbj/file-format.html#sequence) の記載を元に、[CDS feature](/ddbj/cds.html) のアミノ酸翻訳エラーチェックを行うCUIツールです。

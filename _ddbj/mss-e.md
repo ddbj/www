@@ -18,8 +18,6 @@ related_pages:
     url: /ddbj/transchecker-e.html
   - title: Validator error message
     url: /ddbj/validator-e.html
-  - title: Application form for MSS
-    url: /ddbj/mss-form-e.html
 ---
 
 <div class="attention" markdown="1">
@@ -36,7 +34,7 @@ Before submission, read "[Submission of research data from human subjects](/poli
 
 </div>
 
-{% include nuc-portal-entry.html lang="en" query="#mss" body="To start a new submission, go to the nucleotide submission page and upload the submission files you have prepared. For some submission categories, you can complete the submission without preparing the submission files yourself, just by uploading sequence files and filling in a web form." %}
+{% include nuc-portal-entry.html lang="en" body="To start a new submission, go to the nucleotide submission page and upload the submission files you have prepared. For some submission categories, you can complete the submission without preparing the submission files yourself, just by uploading sequence files and filling in a web form." %}
 
 ## Overview  {#outline}
 
@@ -259,7 +257,8 @@ If you specified immediate release in the submission process, the submitted data
 |---|
 | Draft genome w/ annotation | M | M | M | M | OPT | WGS |
 | Draft genome w/o annotation | M | M | NR | NR | OPT | WGS |
-| Finished level genome sequence, non-WGS | M | M | M | M | OPT | GNM |
+| Finished level genome sequence, non-WGS<br>(incl. plasmids / organelles) w/ annotation | M | M | M | M | OPT | GNM |
+| Finished level genome sequence, non-WGS<br>(incl. plasmids / organelles) w/o annotation | M | M | NR | NR | OPT | GNM |
 | Metagenome-Assembled Genome w/ annotation | M | M | M | M | M | MAG |
 | Metagenome-Assembled Genome w/o annotation | M | M | NR | NR | M | MAG |
 | Single Amplified Genome w/ annotation | M | M | M | M | OPT | SAG |
@@ -271,10 +270,11 @@ If you specified immediate release in the submission process, the submitted data
 | Virus/Phage genome | NR | NR | OPT | NR | OPT | MISC |
 | Plasmid genome only | NR | NR | OPT | NR | OPT | MISC |
 | Organelle genome only | NR | NR | OPT | NR | OPT | MISC |
-| Finished Level Genome + Plasmid | M | M | M | M | OPT | GNM, MISC for each submission |
-| Finished Level Genome + Organelle | M | M | M | M | OPT | GNM, MISC for each submission |
 
 M, Mandatory; NR, Not required; OPT, Optional
+
+Chromosome sequences can be submitted together with plasmid or organelle sequences in one set of submission files. In that case, select GNM.  
+When you submit only plasmid or organelle sequences, submit them as general data (MISC). KEYWORD and similar items are not needed.
 
 - Transcriptome
 

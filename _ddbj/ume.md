@@ -16,8 +16,6 @@ related_pages:
     url: /ddbj/transchecker.html
   - title: validator エラーメッセージ
     url: /ddbj/validator.html
-  - title: MSS 利用申し込み
-    url: /ddbj/mss-form.html
 ---
 
 UME (Utilities for MSS file Error check) は Mass Submission System (MSS) を利用して DDBJ に登録する際に必要な [配列ファイル](/ddbj/file-format.html#sequence) と[アノテーションファイル](/ddbj/file-format.html#annotation) のフォーマットチェックと、それらファイルの記載を元に [CDS feature](/ddbj/cds.html) のアミノ酸翻訳チェックを行うGUIツールです。Parser と transChecker を内包しています。

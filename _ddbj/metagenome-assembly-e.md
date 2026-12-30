@@ -182,6 +182,7 @@ the DRA Run.
 
 Submit the MAG as a genome entry of [ENV division](/ddbj/env-e.html)
 through the [Mass Submission System (MSS)](/ddbj/mss-e.html).
+If you do not describe biological features other than source and assembly_gap, you can create the submission files from FASTA files with Single Genome Submission or Batch Genome Submission on the [nucleotide submission page]({{ site.nuc_portal_url }}).
 Following [Qualifier](/ddbj/qualifiers-e.html) of [source feature](/ddbj/features-e.html#source) are required for the MAG submission.
 
 Required for the MAG entry.
