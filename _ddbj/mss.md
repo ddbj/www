@@ -29,7 +29,7 @@ related_pages:
 ヒトを対象とした研究データを登録する場合は[「ヒトを対象とした研究データの登録について」](/policies.html#submission-of-human-data)をご覧ください。
 </div>
 
-{% include nuc-portal-entry.html lang="ja" body="新規登録を行う場合には、Nucleotide Submission のページに移動し、作成した登録ファイルをアップロードしてください。一部の登録区分では、自分で登録ファイルを作成しなくても、塩基配列ファイルをアップロードし必要事項をウェブフォームに入力するだけで登録手続きが行えます。" %}
+{% include nuc-portal-entry.html lang="ja" body="新規登録を行う場合には、Nucleotide Submission に移動し、作成した登録ファイルをアップロードしてください。一部の登録区分では、自分で登録ファイルを作成しなくても、塩基配列ファイルをアップロードし必要事項をウェブフォームに入力するだけで登録手続きが行えます。" %}
 
 ## 概要  {#outline}
 
