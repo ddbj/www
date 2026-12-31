@@ -39,7 +39,7 @@ atttgaacacacctgctgtggctgtaactctgagatgtgctaaataaaccctctt
 
 ### 書式と構文  {#agp_format} 
 
-登録ファイルは、塩基配列Submissionページにアップロードしたときに自動で検証されます。アップロードの前に手元で書式を確かめたい場合は、[UME](/ddbj/ume.html) または [Parser](/ddbj/parser.html) を利用できます。
+登録ファイルは、Nucleotide Submission のページにアップロードしたときに自動で検証されます。アップロードの前に手元で書式を確かめたい場合は、[UME](/ddbj/ume.html) または [Parser](/ddbj/parser.html) を利用できます。
 
   - ベクター，リンカー，アダプターなどの配列（technical
     readと呼びます）は必ず除去してください。ただし、ベクターなどの配列自体を報告する場合は、除去する必要はありません。
@@ -99,7 +99,7 @@ atttgaacacacctgctgtggctgtaactctgagatgtgctaaataaaccctctt
 
 ## 書式と構文
 
-登録ファイルは、塩基配列Submissionページにアップロードしたときに自動で検証されます。アップロードの前に手元で書式を確かめたい場合は、[UME](/ddbj/ume.html) または [Parser](/ddbj/parser.html) を利用できます。
+登録ファイルは、Nucleotide Submission のページにアップロードしたときに自動で検証されます。アップロードの前に手元で書式を確かめたい場合は、[UME](/ddbj/ume.html) または [Parser](/ddbj/parser.html) を利用できます。
 
 Entry  
 : [登録ファイル形式：配列ファイル](#sequence)で示した配列ファイルと対応するエントリ名を入力してください。

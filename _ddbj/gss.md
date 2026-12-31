@@ -27,7 +27,7 @@ GSS division には以下を含みますが、下記で全てを網羅してい�
   - exon trap, gene trap
   - transposon に隣接した配列
 
-GSS 登録には、[Mass Submission System (MSS)](/ddbj/mss.html) をご利用ください。登録の申し込みは[塩基配列Submissionページ]({{ site.nuc_portal_url }})から行います。
+GSS 登録には、[Mass Submission System (MSS)](/ddbj/mss.html) をご利用ください。登録の申し込みは [Nucleotide Submission のページ]({{ site.nuc_portal_url }})から行います。
 
 GSS 登録における注意事項
 :     

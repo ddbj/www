@@ -21,7 +21,7 @@ The HTG division was created to accommodate a growing need to make unfinished ge
 The HTG division of DDBJ contains unfinished genome sequences.    
 When sequences are considered to be finished level, the data will be moved from HTG to corresponding taxonomic division.  
 
-You can submit HTG data to DDBJ through [Mass Submission System (MSS)](/ddbj/mss-e.html). Please visit the [nucleotide submission page]({{ site.nuc_portal_url }}) to make an application.
+You can submit HTG data to DDBJ through [Mass Submission System (MSS)](/ddbj/mss-e.html). Please visit the [Nucleotide Submission page]({{ site.nuc_portal_url }}) to make an application.
 
 Notes on HTG submission  
 : 

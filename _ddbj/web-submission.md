@@ -37,9 +37,9 @@ related_pages:
 ## NSSS (Web版塩基配列登録システム)  {#Web_版塩基配列登録システム}
 
 NSSS (Web版塩基配列登録システム、DDBJ Nucleotide Sequence Submission System) は、アノテーションをつけた塩基配列を Web 経由で登録できるシステムです。
-NSSS の入り口は塩基配列Submissionページに統合されました。利用開始は[塩基配列Submissionページ]({{ site.nuc_portal_url }}?kind=other_small)から行ってください。
+NSSS の入り口は Nucleotide Submission のページに統合されました。利用開始は [Nucleotide Submission のページ]({{ site.nuc_portal_url }}?kind=other_small)から行ってください。
 
-一部の系統マーカー遺伝子（16S rRNA, ITS, COI, rbcL など）は、[塩基配列Submissionページ]({{ site.nuc_portal_url }}?kind=marker_gene)の登録支援ツールMARKitでも登録できます。
+一部の系統マーカー遺伝子（16S rRNA, ITS, COI, rbcL など）は、[Nucleotide Submission のページ]({{ site.nuc_portal_url }}?kind=marker_gene)の登録支援ツールMARKitでも登録できます。
 
 ### <span class="red">NSSS ではなく</span> MSS で登録すべきデータ {#MSS}
 
@@ -113,11 +113,11 @@ BioProject/BioSample との連携のために [DBLINK](/ddbj/flat-file.html#DBLI
 
 <div class="attention start-box" markdown="1">
 
-新規登録をするには、塩基配列Submissionページから NSSS に進み、**\[Create new submission\]** ボタンを押してください。
+新規登録をするには、Nucleotide Submission のページから NSSS に進み、**\[Create new submission\]** ボタンを押してください。
 
 <div class="start-button" markdown="1">
 
-**[塩基配列Submissionページへ移動]({{ site.nuc_portal_url }}?kind=other_small)**
+**[Nucleotide Submission のページへ移動]({{ site.nuc_portal_url }}?kind=other_small)**
 
 </div>
 

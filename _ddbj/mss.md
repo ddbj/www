@@ -29,7 +29,7 @@ related_pages:
 ヒトを対象とした研究データを登録する場合は[「ヒトを対象とした研究データの登録について」](/policies.html#submission-of-human-data)をご覧ください。
 </div>
 
-{% include nuc-portal-entry.html lang="ja" body="新規登録を行う場合には、塩基配列Submissionページに移動し、作成した登録ファイルをアップロードしてください。一部の登録区分では、自分で登録ファイルを作成しなくても、塩基配列ファイルをアップロードし必要事項をウェブフォームに入力するだけで登録手続きが行えます。" %}
+{% include nuc-portal-entry.html lang="ja" body="新規登録を行う場合には、Nucleotide Submission に移動し、作成した登録ファイルをアップロードしてください。一部の登録区分では、自分で登録ファイルを作成しなくても、塩基配列ファイルをアップロードし必要事項をウェブフォームに入力するだけで登録手続きが行えます。" %}
 
 ## 概要  {#outline}
 
@@ -114,7 +114,7 @@ table tr:hover {
   - 全登録データの登録者、REFERENCE、Feature/Qualifier の情報等を記述したタブ区切りテキストファイル。
     参照 [登録ファイル形式：アノテーションファイル](/ddbj/file-format.html#annotation)
   - 原核生物ゲノムの登録では、[DFAST(DDBJ Fast Annotation and Submission Tool) を利用し、遺伝子アノテーションを付与したアノテーションファイルを作成](/ddbj/mss.html#mssdfast)することができます。
-  - 遺伝子アノテーションのないゲノムの登録では、[塩基配列Submissionページのツールを利用し、アノテーションファイルを作成](/ddbj/mss.html#mssggs)することができます。
+  - 遺伝子アノテーションのないゲノムの登録では、[Nucleotide Submission のページのツールを利用し、アノテーションファイルを作成](/ddbj/mss.html#mssggs)することができます。
 - AGP ファイル ([CON](/ddbj/con.html) エントリ登録時のみ必要)
   - <span class="red">**\[重要\] CON データの新規登録は受け付けを終了しました。**</span>
   - CON エントリを構築する際のピースエントリの順序、種類、方向等が記載された、9列からなるタブ区切りテキストファイル。
@@ -131,8 +131,8 @@ table tr:hover {
 - [アノテーションファイルに関する説明](https://www.ddbj.nig.ac.jp/ddbj/file-format.html)
 - 原核生物ゲノムのアノテーションファイル作成には、[**DFAST (DDBJ Fast Annotation and Submission Tool)**](https://dfast.ddbj.nig.ac.jp/) の利用を推奨しています。
   - [DFAST を利用した登録ファイルの作成](/ddbj/mss.html#mssdfast)をお読みいただき、登録ファイルを取得してください。
-- [全長規模のゲノム配列](/ddbj/genome.html)で source と assembly_gap 以外の biological feature の記載を行わない場合のアノテーションファイルの作成には、[塩基配列Submissionページ]({{ site.nuc_portal_url }}) のツールの利用を推奨しています。
-  - [塩基配列Submissionページの利用案内](/ddbj/submission-portal.html)をお読みください。
+- [全長規模のゲノム配列](/ddbj/genome.html)で source と assembly_gap 以外の biological feature の記載を行わない場合のアノテーションファイルの作成には、[Nucleotide Submission のページ]({{ site.nuc_portal_url }}) のツールの利用を推奨しています。
+  - [Nucleotide Submission のページの利用案内](/ddbj/submission-portal.html)をお読みください。
 - [全長規模のゲノム配列](/ddbj/genome.html)では　source と assembly_gap 以外の biological feature の記載は任意ですが、過去に登録例がない新規性の高い種が対象の場合、最低でも１つのゲノムに代表としてアノテーションの記載が必要です。
 - [全長規模のゲノム配列](/ddbj/genome.html)でアノテーションを記載する場合は、[BioSample](/biosample/index.html) の登録時に [locus_tag prefix](/ddbj/qualifiers.html#locus_tag) の取得が必要です。
 - [TSA](/ddbj/tsa.html) では source と assembly_gap 以外の biological feature の記載は任意であり、基本的には不要です。
@@ -140,7 +140,7 @@ table tr:hover {
 - アノテーションが必要なデータ種別については、[対応表](#mssprjtable)を参照してください。
 
 ### ファイルチェックツール  {#prep-4}
-登録ファイルは、塩基配列Submissionページにアップロードしたときに自動で検証されます。アップロードの前に手元で確かめたい場合は、DDBJ が提供するデータファイル用チェックツールを利用できます。
+登録ファイルは、Nucleotide Submission のページにアップロードしたときに自動で検証されます。アップロードの前に手元で確かめたい場合は、DDBJ が提供するデータファイル用チェックツールを利用できます。
 
 - UME (Utilities for MSS file Error check)
 [配列ファイル](/ddbj/file-format.html#sequence)と[アノテーションファイル](/ddbj/file-format.html#annotation)のフォーマットチェックと、それらファイルの記載を元に [CDS feature](/ddbj/cds.html) のアミノ酸翻訳チェックを行います。Parser と transChecker を内包しています。
@@ -168,7 +168,7 @@ OS: Linux
 - SCP/SFTP 転送を利用いただくには、[アカウントへの公開鍵の登録](/key.html#register-public-key)が必要です。ファイル転送手順につきましては、「[データのアップロード](/upload.html)」をご参照ください。
 
 ## 登録申し込み  {#submission}
-[塩基配列Submissionページ]({{ site.nuc_portal_url }}#mss) の「登録ファイルをアップロード / Mass Submission System (MSS)」から、登録ファイルをアップロードしてください。アップロードしたファイルの検証結果を確認し、必要事項を入力して Submit すると、申し込みが完了します。
+[Nucleotide Submission のページ]({{ site.nuc_portal_url }}#mss) の「登録ファイルをアップロード / Mass Submission System (MSS)」から、登録ファイルをアップロードしてください。アップロードしたファイルの検証結果を確認し、必要事項を入力して Submit すると、申し込みが完了します。
 
 単一の申し込み（Submission）にまとめられるのは、以下の条件を全て満たすエントリセットのみです。条件の異なるファイルをまとめてアップロードした場合は、条件ごとに別々の Submission に分かれます。
 
@@ -205,14 +205,14 @@ c. 単一真核生物個体の chromosome ドラフトゲノムとアセンブ�
 
 ## 登録ファイル送付方法  {#sendfiles}
 
-登録ファイルは、塩基配列Submissionページから以下のいずれかの方法で送付できます。
+登録ファイルは、Nucleotide Submission のページから以下のいずれかの方法で送付できます。
 - ブラウザ上でアップロード（合計 1 Gbyte まで）
 - [DFAST](https://dfast.ddbj.nig.ac.jp/) の job ID を指定して取り込む
   - DFAST にて、登録ファイルを作成済みの場合
 - SFTP サーバーに転送済みの登録ファイルを取り込む
   - ファイルサイズが合計で 1 Gbyte を超える場合は、[公開鍵と秘密鍵](/ddbj-account.html#generate-key-pair)を用いた SCP/SFTP によるファイル転送を選択してください（塩基配列ファイルは合計 20 Gbyte まで）。アカウントに[認証用公開鍵を登録](/account.html#register-public-key)後、「[データのアップロード](/upload.html)」に従い転送してください。
   - 以下の説明をお読みください。
-- 塩基配列Submissionページのツールで登録ファイルを作成した場合は、ツールの画面からそのまま Submit できます。
+- Nucleotide Submission のページのツールで登録ファイルを作成した場合は、ツールの画面からそのまま Submit できます。
 
 <div class="attention" markdown="1">
 ＜お願い＞ 特に理由のない限り、電子メール添付による登録ファイル送付はおやめください。
@@ -220,7 +220,7 @@ c. 単一真核生物個体の chromosome ドラフトゲノムとアセンブ�
 
 ### SFTP サーバーに設置する登録ファイルの形式 {#sftpmss}
 
-- 登録ファイルは、SFTP サーバーの mass ディレクトリ（~/mass）、またはその配下のサブディレクトリに設置してください。塩基配列Submissionページの「SFTP から取り込む」で、取り込むディレクトリを選択します。
+- 登録ファイルは、SFTP サーバーの mass ディレクトリ（~/mass）、またはその配下のサブディレクトリに設置してください。Nucleotide Submission のページの「SFTP から取り込む」で、取り込むディレクトリを選択します。
 - 選択したディレクトリの直下にあるファイルのみを取り込みます。サブディレクトリの中のファイルは取り込みませんので、登録ファイルは 1 つのディレクトリにまとめて設置してください。
 - 登録ファイル名には次の制約があります。
     - アノテーションファイルの拡張子が <span style="background-color: #e8e8e8;">.ann</span> であること。
@@ -231,7 +231,7 @@ c. 単一真核生物個体の chromosome ドラフトゲノムとアセンブ�
 - 取り込めるファイルサイズは、アノテーションファイルが合計 1 Gbyte まで、塩基配列ファイルが合計 20 Gbyte まで（いずれも展開後のサイズ）です。
 
 ## 査定作業  {#review}
-配列ファイルとアノテーションファイルを[塩基配列Submissionページにアップロード](/ddbj/mss.html#sendfiles)し、検証結果を確認のうえ Submit してください。
+配列ファイルとアノテーションファイルを [Nucleotide Submission のページにアップロード](/ddbj/mss.html#sendfiles)し、検証結果を確認のうえ Submit してください。
 
 送付された全データを DDBJ で査定し、修正依頼や疑問等があれば通知します。ファイルの内容に問題がなければ、データ登録作業を行い、Contact person のメールアドレス、または登録担当者宛に、アクセッション番号通知メールを送信します。
 
@@ -302,13 +302,13 @@ M, Mandatory; NR, Not required; OPT, Optional
 1. DFAST からダウンロードしたファイルを submit する場合
     1. 実行したjobの[履歴管理画面](https://dfast.ddbj.nig.ac.jp/help_login)にて登録を希望する job ID をチェックして選択状態にします。
     1. ファイル形式に"MSS"を選択し"DOWNLOAD"ボタンをクリックしてファイルをダウンロードしてください。このとき入力されたメタ情報のチェックを行います。警告が出た場合には入力した情報を確認してください（注２）。ファイルダウンロード後にテキストエディタ等で開いて修正をすることも可能です。
-1. [塩基配列Submissionページ]({{ site.nuc_portal_url }}) の「DFAST のジョブ結果を取り込む」で job ID を指定してください。ダウンロードしたファイルの場合は、「登録ファイルをアップロード / Mass Submission System (MSS)」からアップロードしてください。
+1. [Nucleotide Submission のページ]({{ site.nuc_portal_url }}) の「DFAST のジョブ結果を取り込む」で job ID を指定してください。ダウンロードしたファイルの場合は、「登録ファイルをアップロード / Mass Submission System (MSS)」からアップロードしてください。
 
 注１）ログインしていない状態でも DFAST を使ってゲノムアノテーションをすることは可能です。その場合には、履歴管理画面で job ID を指定して実行済みのjobを履歴に取り込むことができます。
 
 注２）メタ情報のチェックは簡易的なものですのでキュレーターによる査定時に修正が必要になることもあります。
 
 ## 遺伝子アノテーションのないゲノムの登録  {#mssggs}
-遺伝子アノテーションを行わないゲノム配列の登録用サポートツールとして提供されていた GGS（Genome/gene Submission Tool）は、[塩基配列Submissionページ]({{ site.nuc_portal_url }})に統合されました。塩基配列ファイルをアップロードし、必要事項をウェブフォームで入力するだけで登録手続きが行えます。
+遺伝子アノテーションを行わないゲノム配列の登録用サポートツールとして提供されていた GGS（Genome/gene Submission Tool）は、[Nucleotide Submission のページ]({{ site.nuc_portal_url }})に統合されました。塩基配列ファイルをアップロードし、必要事項をウェブフォームで入力するだけで登録手続きが行えます。
 
 登録には、事前に [BioProject](/bioproject/index.html)、[BioSample](/biosample/index.html) の登録が必要です。
